@@ -1,0 +1,133 @@
+{
+  "schema": "TT-F8/1",
+  "route_sha256": "8b264c1c3aae3ec5fd1e877084418082f1efc7333fc4e7481006a69a3b307fc0",
+  "length_m": 418.21807359793627,
+  "width_m": 6.0,
+  "positive_direction": "increasing polyline index, Blender XY metres",
+  "spawn": {
+    "ground_xy": [
+      -34.12932205200195,
+      15.64315128326416
+    ],
+    "yaw_rad": -0.42977542109221406
+  },
+  "gates": [
+    {
+      "name": "Line",
+      "vertex": 12,
+      "s_m": 36.362373715452385,
+      "xy_m": [
+        -16.52777777777777,
+        7.575494524052578
+      ],
+      "forward_xy": [
+        0.9090593428863094,
+        -0.41666666666666685
+      ],
+      "half_width_m": 3.0
+    },
+    {
+      "name": "East",
+      "vertex": 86,
+      "s_m": 159.0980789726629,
+      "xy_m": [
+        85.0,
+        -6.123233995736766e-15
+      ],
+      "forward_xy": [
+        3.470141353936975e-18,
+        1.0
+      ],
+      "half_width_m": 3.0
+    },
+    {
+      "name": "West",
+      "vertex": 222,
+      "s_m": 368.2071157716309,
+      "xy_m": [
+        -85.0,
+        -3.061616997868383e-15
+      ],
+      "forward_xy": [
+        2.1861890529802945e-16,
+        1.0
+      ],
+      "half_width_m": 3.0
+    }
+  ],
+  "landmarks": [
+    {
+      "type": "static rounded guardrail",
+      "centreline_xy_m": [
+        [
+          87.84530421435039,
+          -6.739710680578206
+        ],
+        [
+          88.29489023573893,
+          -4.492693050234526
+        ],
+        [
+          88.56345146571643,
+          -2.216930872751308
+        ],
+        [
+          88.64926960691777,
+          0.07301599842641394
+        ],
+        [
+          88.56345146571643,
+          2.2169308727512975
+        ],
+        [
+          88.29489023573893,
+          4.492693050234509
+        ],
+        [
+          87.84530421435039,
+          6.739710680578228
+        ]
+      ],
+      "core_radius_m": 0.1,
+      "height_m": 0.62,
+      "use": "time-trial physical barrier; post faces set behind rail, rounded ends, inside edge 3.55 m from centreline. Same swept rail shape for render and contact; not in original course GLB."
+    },
+    {
+      "type": "static rounded guardrail",
+      "centreline_xy_m": [
+        [
+          -87.84530421435036,
+          -6.739710680578338
+        ],
+        [
+          -88.29489023573892,
+          -4.4926930502345845
+        ],
+        [
+          -88.56345146571643,
+          -2.2169308727513384
+        ],
+        [
+          -88.64926960691777,
+          0.073015998426417
+        ],
+        [
+          -88.56345146571643,
+          2.2169308727513006
+        ],
+        [
+          -88.29489023573892,
+          4.492693050234536
+        ],
+        [
+          -87.84530421435038,
+          6.739710680578288
+        ]
+      ],
+      "core_radius_m": 0.1,
+      "height_m": 0.62,
+      "use": "time-trial physical barrier; post faces set behind rail, rounded ends, inside edge 3.55 m from centreline. Same swept rail shape for render and contact; not in original course GLB."
+    }
+  ],
+  "rule": "Continuous reference-point lane, ordered sectors and directed finish; do not credit a disconnected wheel or airborne debris. Heights from route-relative road; no bridge at crossover."
+}

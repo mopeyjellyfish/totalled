@@ -1,0 +1,7 @@
+{
+  "node": "Driver_Eye",
+  "position_gltf_m": [-0.275, 1.105, -0.35],
+  "forward_gltf": [0.99, -0.1091, 0.0916],
+  "up_gltf": [0.1086, 0.994, 0.01005],
+  "horizontal_fov_degrees": 94
+}

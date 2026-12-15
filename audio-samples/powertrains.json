@@ -1,0 +1,137 @@
+{
+  "asti": {
+    "file": "power_asti.mp3",
+    "source": "0291",
+    "sha256": "b9c69ade2a488a9227f173641278e4fec1a59fc000ee41986281aba3a3998ed2",
+    "pulsesPerRev": 2,
+    "rpm": [
+      1800,
+      2850,
+      3900,
+      5000,
+      6600
+    ],
+    "regionSeconds": 0.32,
+    "intake": true,
+    "cutRegions": 2,
+    "evidence": "authored",
+    "recordings": {
+      "0291": "b9c69ade2a488a9227f173641278e4fec1a59fc000ee41986281aba3a3998ed2",
+      "183654": "6a15cf26e8f1fbf960f714584185a207d0d0ac35e1c6006dd14f3352780f1397",
+      "871322": "4b25ce1c981cc5a238cd97e5023ddca1cf6c35da414e4f0f00f1784929dce8eb",
+      "369797": "961283b9b434620b9497cd1c35a62064cf72c8ab5702448aba154681de401b9b"
+    }
+  },
+  "ironclad": {
+    "file": "power_ironclad.mp3",
+    "source": "0534",
+    "sha256": "38c4e76bc775607c6549f6f0659dd80fc591e3cbc426c69c1ffab849e9115073",
+    "pulsesPerRev": 2,
+    "rpm": [
+      1500,
+      2300,
+      3100,
+      4050,
+      5400
+    ],
+    "regionSeconds": 0.32,
+    "intake": true,
+    "cutRegions": 2,
+    "evidence": "authored",
+    "recordings": {
+      "0534": "38c4e76bc775607c6549f6f0659dd80fc591e3cbc426c69c1ffab849e9115073",
+      "213665": "2409167b76233268c2f416fa6660ffbaa0285c1743852be2f5aefb1967349c13",
+      "871322": "4b25ce1c981cc5a238cd97e5023ddca1cf6c35da414e4f0f00f1784929dce8eb",
+      "369797": "961283b9b434620b9497cd1c35a62064cf72c8ab5702448aba154681de401b9b"
+    }
+  },
+  "sierra": {
+    "file": "power_sierra.mp3",
+    "source": "1147",
+    "sha256": "c2c43acdcc6c4b272d0f90e1918f85ec80c55633024dc1141124513a022cdf40",
+    "pulsesPerRev": 2,
+    "rpm": [
+      1250,
+      1800,
+      2350,
+      3000,
+      4050
+    ],
+    "regionSeconds": 0.32,
+    "intake": true,
+    "cutRegions": 0,
+    "evidence": "authored",
+    "recordings": {
+      "1147": "c2c43acdcc6c4b272d0f90e1918f85ec80c55633024dc1141124513a022cdf40"
+    }
+  },
+  "viper": {
+    "file": "power_viper.mp3",
+    "source": "0600",
+    "sha256": "1b36a329d373770b96af3182c0d5d2309e29cf32c506e99642f7b24ded58a824",
+    "pulsesPerRev": 1.5,
+    "rpm": [
+      1950,
+      2800,
+      3900,
+      5250,
+      7200
+    ],
+    "regionSeconds": 0.32,
+    "intake": true,
+    "cutRegions": 2,
+    "evidence": "authored",
+    "recordings": {
+      "0600": "1b36a329d373770b96af3182c0d5d2309e29cf32c506e99642f7b24ded58a824",
+      "55727": "2387d2c74a32f3bd9ff773fe33d3dd6a04a05708ab92ad17d85e88917d43b735",
+      "871322": "4b25ce1c981cc5a238cd97e5023ddca1cf6c35da414e4f0f00f1784929dce8eb",
+      "369797": "961283b9b434620b9497cd1c35a62064cf72c8ab5702448aba154681de401b9b"
+    }
+  },
+  "bison": {
+    "file": "power_bison.mp3",
+    "source": "1146",
+    "sha256": "3d5d38f52f8aae70ac4bf6c99ebb576b304b40cb53db0cc0416726a4abc73202",
+    "pulsesPerRev": 2,
+    "rpm": [
+      1200,
+      1700,
+      2250,
+      3000,
+      4200
+    ],
+    "regionSeconds": 0.32,
+    "intake": true,
+    "cutRegions": 2,
+    "evidence": "authored",
+    "recordings": {
+      "1146": "3d5d38f52f8aae70ac4bf6c99ebb576b304b40cb53db0cc0416726a4abc73202",
+      "213665": "2409167b76233268c2f416fa6660ffbaa0285c1743852be2f5aefb1967349c13",
+      "871322": "4b25ce1c981cc5a238cd97e5023ddca1cf6c35da414e4f0f00f1784929dce8eb",
+      "369797": "961283b9b434620b9497cd1c35a62064cf72c8ab5702448aba154681de401b9b"
+    }
+  },
+  "valkyrie": {
+    "file": "power_valkyrie.mp3",
+    "source": "0675",
+    "sha256": "62858db6e69c0df66ae1f77f13d9fa3cea16cf28ee1a9cf62b825644fd0b70fa",
+    "pulsesPerRev": 1.5,
+    "rpm": [
+      1700,
+      2600,
+      3600,
+      4950,
+      6800
+    ],
+    "regionSeconds": 0.32,
+    "intake": true,
+    "cutRegions": 2,
+    "evidence": "authored",
+    "recordings": {
+      "0675": "62858db6e69c0df66ae1f77f13d9fa3cea16cf28ee1a9cf62b825644fd0b70fa",
+      "496171": "911e96ceaaa27885a71aacdfd08846916e1cd49aab005f4482071fcbd5d66844",
+      "871322": "4b25ce1c981cc5a238cd97e5023ddca1cf6c35da414e4f0f00f1784929dce8eb",
+      "369797": "961283b9b434620b9497cd1c35a62064cf72c8ab5702448aba154681de401b9b"
+    }
+  }
+}

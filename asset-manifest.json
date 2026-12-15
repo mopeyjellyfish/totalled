@@ -1,0 +1,2267 @@
+{
+  "schema": 1,
+  "appVersion": "af46962d5c9c0752",
+  "wasmBuild": "577c3be3d3f9d93b",
+  "files": {
+    "car.glb": {
+      "hash": "991933ae98c323d3",
+      "bytes": 936396
+    },
+    "car-lod1.glb": {
+      "hash": "9755c12f2d2a0447",
+      "bytes": 695852
+    },
+    "knobby-wheel.glb": {
+      "hash": "9b7f717f9aca8bca",
+      "bytes": 329740
+    },
+    "infield-trucks.glb": {
+      "hash": "a0f3040b3d9d1571",
+      "bytes": 1375208
+    },
+    "fairgrounds-hero.glb": {
+      "hash": "72aea63288c84112",
+      "bytes": 768740
+    },
+    "hero-sierra-trees.glb": {
+      "hash": "c4dee94e41ff9587",
+      "bytes": 2752332
+    },
+    "sculta-trackside-kit.glb": {
+      "hash": "d617aaa9a43de506",
+      "bytes": 83468
+    },
+    "flood-near.glb": {
+      "hash": "c15cabfc1022d382",
+      "bytes": 154944
+    },
+    "flood-far.glb": {
+      "hash": "d9682ca54bb3732a",
+      "bytes": 3588
+    },
+    "sculta-nature-kit.glb": {
+      "hash": "af1b2100c816bc28",
+      "bytes": 152948
+    },
+    "woodland-props.glb": {
+      "hash": "f5501021387d7e58",
+      "bytes": 279676
+    },
+    "garage-shell.glb": {
+      "hash": "d1b7d07e21de5351",
+      "bytes": 434544
+    },
+    "garage-corkboard.glb": {
+      "hash": "ddcd2f812a2b5b37",
+      "bytes": 94760
+    },
+    "garage-map-table.glb": {
+      "hash": "57966f6cad11a107",
+      "bytes": 99432
+    },
+    "garage-props.glb": {
+      "hash": "27e01a67e6a4d623",
+      "bytes": 391056
+    },
+    "garage-dressing.glb": {
+      "hash": "9b8534bd64d6f036",
+      "bytes": 200580
+    },
+    "vehicles/asti-89-coach.glb": {
+      "hash": "e06906003968fa19",
+      "bytes": 1858636
+    },
+    "vehicles/bison-v8-74-coach.glb": {
+      "hash": "5e40a3910d1cc8cc",
+      "bytes": 1900276
+    },
+    "vehicles/bison-v8-74-rim.glb": {
+      "hash": "f219a7b29336a787",
+      "bytes": 299388
+    },
+    "vehicles/bison-v8-74.glb": {
+      "hash": "84880cffa3c6d08d",
+      "bytes": 1477784
+    },
+    "vehicles/dune-viper-92-coach.glb": {
+      "hash": "595bbef436b8ce43",
+      "bytes": 1655768
+    },
+    "vehicles/dune-viper-92-rim.glb": {
+      "hash": "09533fa33805c376",
+      "bytes": 304644
+    },
+    "vehicles/dune-viper-92.glb": {
+      "hash": "50adecc016c9ca4c",
+      "bytes": 1608992
+    },
+    "vehicles/ironclad-v8-coach.glb": {
+      "hash": "b63adcc5ff11f73f",
+      "bytes": 1901100
+    },
+    "vehicles/ironclad-v8-rim.glb": {
+      "hash": "9606fe77fd753b96",
+      "bytes": 206716
+    },
+    "vehicles/ironclad-v8.glb": {
+      "hash": "c121428f1cd39084",
+      "bytes": 1877992
+    },
+    "vehicles/race-kit.glb": {
+      "hash": "694336882aa79a18",
+      "bytes": 1536276
+    },
+    "vehicles/sierra-4x4-coach.glb": {
+      "hash": "a5b685d7f17b69aa",
+      "bytes": 1927020
+    },
+    "vehicles/sierra-4x4-rim.glb": {
+      "hash": "a09577180901debb",
+      "bytes": 360772
+    },
+    "vehicles/sierra-4x4.glb": {
+      "hash": "92a670c20376fed6",
+      "bytes": 2005328
+    },
+    "vehicles/valkyrie-85-coach.glb": {
+      "hash": "aba3757fe586abbc",
+      "bytes": 1650692
+    },
+    "vehicles/valkyrie-85-rim.glb": {
+      "hash": "fc2c7c03df44dc0f",
+      "bytes": 200724
+    },
+    "vehicles/valkyrie-85.glb": {
+      "hash": "63a58baa59db416c",
+      "bytes": 1817932
+    },
+    "textures/aerial_grass_rock/aerial_grass_rock_albedo_1k.jpg": {
+      "hash": "57b8041bfe0d0f01",
+      "bytes": 666655
+    },
+    "textures/aerial_grass_rock/aerial_grass_rock_normal_gl_1k.webp": {
+      "hash": "298e19f9fafe8c90",
+      "bytes": 371994
+    },
+    "textures/aerial_grass_rock/aerial_grass_rock_orm_1k.jpg": {
+      "hash": "95d8f5180bafaab3",
+      "bytes": 216829
+    },
+    "textures/alpine/infield_meadow_alb.webp": {
+      "hash": "431ec73ba8a13088",
+      "bytes": 542420
+    },
+    "textures/alpine/infield_meadow_nrm.webp": {
+      "hash": "a96dc937a37f1122",
+      "bytes": 705338
+    },
+    "textures/alpine/infield_meadow_orm.webp": {
+      "hash": "6def00e6109f712e",
+      "bytes": 421970
+    },
+    "textures/alpine/mossy_boulder_alb.webp": {
+      "hash": "c95f0c1ffb1833b3",
+      "bytes": 493428
+    },
+    "textures/alpine/mossy_boulder_nrm.webp": {
+      "hash": "78265959e62d96e2",
+      "bytes": 719608
+    },
+    "textures/alpine/mossy_boulder_orm.webp": {
+      "hash": "8d59612d74c6c73a",
+      "bytes": 411022
+    },
+    "textures/alpine/sierra_granite_cliff_alb.webp": {
+      "hash": "cc7f0d252d63c125",
+      "bytes": 448572
+    },
+    "textures/alpine/sierra_granite_cliff_nrm.webp": {
+      "hash": "0bab64539db3e5db",
+      "bytes": 702426
+    },
+    "textures/alpine/sierra_granite_cliff_orm.webp": {
+      "hash": "d2f355341f91796b",
+      "bytes": 376940
+    },
+    "textures/alpine/woodland_floor_alb.webp": {
+      "hash": "375cf3d1cd46c8a8",
+      "bytes": 560478
+    },
+    "textures/alpine/woodland_floor_nrm.webp": {
+      "hash": "dab90bdc41b9d1c6",
+      "bytes": 737710
+    },
+    "textures/alpine/woodland_floor_orm.webp": {
+      "hash": "a83728d3a1e8c985",
+      "bytes": 446748
+    },
+    "textures/asphalt_02/asphalt_02_albedo_1k.jpg": {
+      "hash": "1aa5ce99f58a625c",
+      "bytes": 731707
+    },
+    "textures/asphalt_02/asphalt_02_normal_gl_1k.webp": {
+      "hash": "0c9dfcce44bbcf99",
+      "bytes": 489020
+    },
+    "textures/asphalt_02/asphalt_02_orm_1k.jpg": {
+      "hash": "56bd8e591a3db579",
+      "bytes": 296770
+    },
+    "textures/asphalt_track/asphalt_track_albedo_1k.jpg": {
+      "hash": "05c4e79cd9916007",
+      "bytes": 858925
+    },
+    "textures/asphalt_track/asphalt_track_normal_gl_1k.webp": {
+      "hash": "67503c8cc5a079a9",
+      "bytes": 287010
+    },
+    "textures/asphalt_track/asphalt_track_orm_1k.jpg": {
+      "hash": "1ad38c055c975478",
+      "bytes": 529896
+    },
+    "textures/bark_brown_02/bark_brown_02_albedo_1k.jpg": {
+      "hash": "920fa0bed0c9d78c",
+      "bytes": 659592
+    },
+    "textures/bark_brown_02/bark_brown_02_normal_gl_1k.webp": {
+      "hash": "8cace48f722040c0",
+      "bytes": 420402
+    },
+    "textures/bark_brown_02/bark_brown_02_orm_1k.jpg": {
+      "hash": "6bd86d37b3b9b40c",
+      "bytes": 232742
+    },
+    "textures/brown_mud_dry/brown_mud_dry_albedo_1k.jpg": {
+      "hash": "a56281b644de6147",
+      "bytes": 920456
+    },
+    "textures/brown_mud_dry/brown_mud_dry_disp_1k.jpg": {
+      "hash": "f658d1554887820d",
+      "bytes": 97847
+    },
+    "textures/brown_mud_dry/brown_mud_dry_normal_gl_1k.jpg": {
+      "hash": "4dd82ecb3e810d4d",
+      "bytes": 1539092
+    },
+    "textures/brown_mud_dry/brown_mud_dry_orm_1k.jpg": {
+      "hash": "4521708cf2976046",
+      "bytes": 242778
+    },
+    "textures/concrete/jersey_barrier_scuffed_1k.webp": {
+      "hash": "a4f8eb7d4468b316",
+      "bytes": 229142
+    },
+    "textures/concrete_wall_003/concrete_wall_003_albedo_1k.jpg": {
+      "hash": "7d1d4b9f5ed1aa3e",
+      "bytes": 264756
+    },
+    "textures/concrete_wall_003/concrete_wall_003_normal_gl_1k.webp": {
+      "hash": "aa6bd4123aeaa598",
+      "bytes": 329788
+    },
+    "textures/concrete_wall_003/concrete_wall_003_orm_1k.jpg": {
+      "hash": "55987cae8c5d6eb0",
+      "bytes": 204702
+    },
+    "textures/corrugated_iron_02/corrugated_iron_02_albedo_1k.jpg": {
+      "hash": "7a7b43099d015c1b",
+      "bytes": 568492
+    },
+    "textures/corrugated_iron_02/corrugated_iron_02_normal_gl_1k.webp": {
+      "hash": "308dfd8e83b4d82e",
+      "bytes": 29824
+    },
+    "textures/corrugated_iron_02/corrugated_iron_02_orm_1k.jpg": {
+      "hash": "da4197f5b3e199ef",
+      "bytes": 904443
+    },
+    "textures/decals/hazard_mud_scuff_tiling.webp": {
+      "hash": "29271fef0366e3d2",
+      "bytes": 125750
+    },
+    "textures/decals/leakage_rust_oil_tiling.webp": {
+      "hash": "cf18ad7b88ad36bf",
+      "bytes": 74362
+    },
+    "textures/foliage/bald_cypress_albedo.webp": {
+      "hash": "c36f001b974b1eb9",
+      "bytes": 66562
+    },
+    "textures/foliage/bald_cypress_normal.webp": {
+      "hash": "f9568f5def6ef76c",
+      "bytes": 52796
+    },
+    "textures/foliage/birch_branch_albedo.webp": {
+      "hash": "f47bcb5103ba3ad9",
+      "bytes": 122544
+    },
+    "textures/foliage/birch_branch_normal.webp": {
+      "hash": "d09a122b0ce4a720",
+      "bytes": 108702
+    },
+    "textures/foliage/hawthorn_bush_albedo.webp": {
+      "hash": "828e6a1063785c40",
+      "bytes": 250654
+    },
+    "textures/foliage/hawthorn_bush_normal.webp": {
+      "hash": "b11e3e6804b345d5",
+      "bytes": 218556
+    },
+    "textures/foliage/hf_black_oak_bough_alb.webp": {
+      "hash": "7cb4b952a525e271",
+      "bytes": 217218
+    },
+    "textures/foliage/hf_black_oak_bough_nrm.webp": {
+      "hash": "367c598c2a59fda8",
+      "bytes": 204794
+    },
+    "textures/foliage/hf_cedar_bough_alb.webp": {
+      "hash": "87bbb89ed67f2499",
+      "bytes": 480246
+    },
+    "textures/foliage/hf_cedar_bough_nrm.webp": {
+      "hash": "77a92e685cd15d55",
+      "bytes": 412984
+    },
+    "textures/foliage/hf_douglas_fir_bough_alb.webp": {
+      "hash": "8ca4a37e469509cc",
+      "bytes": 367094
+    },
+    "textures/foliage/hf_douglas_fir_bough_nrm.webp": {
+      "hash": "38a022271246fd57",
+      "bytes": 1571848
+    },
+    "textures/foliage/hf_golden_oak_bough_alb.webp": {
+      "hash": "0b6d13266635d6e2",
+      "bytes": 198660
+    },
+    "textures/foliage/hf_golden_oak_bough_nrm.webp": {
+      "hash": "3cc865c3bd827da5",
+      "bytes": 1125832
+    },
+    "textures/foliage/hf_ponderosa_bough_alb.webp": {
+      "hash": "14b91d6a35f6e0c9",
+      "bytes": 472042
+    },
+    "textures/foliage/hf_ponderosa_bough_nrm.webp": {
+      "hash": "97a784f591acb49a",
+      "bytes": 341270
+    },
+    "textures/foliage/hf_sugar_pine_bough_alb.webp": {
+      "hash": "cd343dac75293a7b",
+      "bytes": 441164
+    },
+    "textures/foliage/hf_sugar_pine_bough_nrm.webp": {
+      "hash": "9d3868e8ebb40ccb",
+      "bytes": 1750766
+    },
+    "textures/foliage/live_oak_albedo.webp": {
+      "hash": "0cbee0d4828bcc5c",
+      "bytes": 192702
+    },
+    "textures/foliage/live_oak_normal.webp": {
+      "hash": "a42a75f2df3d7db9",
+      "bytes": 141698
+    },
+    "textures/foliage/oak_branch_albedo.webp": {
+      "hash": "53767ce305744f7e",
+      "bytes": 135216
+    },
+    "textures/foliage/oak_branch_normal.webp": {
+      "hash": "97d195649e7b95b2",
+      "bytes": 124790
+    },
+    "textures/foliage/pine_branch_albedo.webp": {
+      "hash": "a636454ceb33700e",
+      "bytes": 239630
+    },
+    "textures/foliage/pine_branch_normal.webp": {
+      "hash": "162d40e8637ff3ef",
+      "bytes": 169804
+    },
+    "textures/foliage/sabal_palm_albedo.webp": {
+      "hash": "4c394a453bc7010d",
+      "bytes": 52558
+    },
+    "textures/foliage/sabal_palm_normal.webp": {
+      "hash": "76c1c66c02d6fea2",
+      "bytes": 51860
+    },
+    "textures/foliage/saw_palmetto_albedo.webp": {
+      "hash": "3c79f7c6c2c7663f",
+      "bytes": 53570
+    },
+    "textures/foliage/saw_palmetto_normal.webp": {
+      "hash": "c94032cb5b8e3cdc",
+      "bytes": 58374
+    },
+    "textures/foliage/sawgrass_cattail_albedo.webp": {
+      "hash": "3647cc3dc9dbed04",
+      "bytes": 81138
+    },
+    "textures/foliage/sawgrass_cattail_normal.webp": {
+      "hash": "9b5d213ba30b2458",
+      "bytes": 69452
+    },
+    "textures/foliage/shrub_sprig_albedo.webp": {
+      "hash": "faa088ffd6d6796e",
+      "bytes": 44164
+    },
+    "textures/foliage/shrub_sprig_normal.webp": {
+      "hash": "7df94326af71855c",
+      "bytes": 50798
+    },
+    "textures/foliage/sierra_cedar_bough_alb.webp": {
+      "hash": "b59707508a9ae0ed",
+      "bytes": 248860
+    },
+    "textures/foliage/sierra_cedar_bough_nrm.webp": {
+      "hash": "c0d5c1d3db8945db",
+      "bytes": 31576
+    },
+    "textures/foliage/sierra_oak_bough_alb.webp": {
+      "hash": "e8f06f9e2b008406",
+      "bytes": 181110
+    },
+    "textures/foliage/sierra_oak_bough_nrm.webp": {
+      "hash": "b2eb091dce4e995e",
+      "bytes": 21518
+    },
+    "textures/foliage/sierra_pine_bough_alb.webp": {
+      "hash": "d64095d4a88ec819",
+      "bytes": 305778
+    },
+    "textures/foliage/sierra_pine_bough_nrm.webp": {
+      "hash": "763d0f9a5fd37f66",
+      "bytes": 32860
+    },
+    "textures/foliage/sierra_sugar_pine_alb.webp": {
+      "hash": "b54a391df187785a",
+      "bytes": 320062
+    },
+    "textures/foliage/sierra_sugar_pine_nrm.webp": {
+      "hash": "1fc4e5cf82b7fb17",
+      "bytes": 820250
+    },
+    "textures/foliage/spanish_moss_albedo.webp": {
+      "hash": "a79056cc7cabf644",
+      "bytes": 89552
+    },
+    "textures/foliage/spanish_moss_normal.webp": {
+      "hash": "821093d2a90f7f3b",
+      "bytes": 79466
+    },
+    "textures/foliage/wild_oat_clump.webp": {
+      "hash": "e0a3877692b2261d",
+      "bytes": 168802
+    },
+    "textures/foliage/wildflower_clump.webp": {
+      "hash": "0416af67b82d6f20",
+      "bytes": 147430
+    },
+    "textures/foliage/woodland_fern_albedo.webp": {
+      "hash": "3eba91ecac035cdb",
+      "bytes": 139428
+    },
+    "textures/foliage/woodland_fern_normal.webp": {
+      "hash": "f66f856b4f289e47",
+      "bytes": 119276
+    },
+    "textures/forrest_ground_01/forrest_ground_01_albedo_1k.jpg": {
+      "hash": "3dd6875cb3908e02",
+      "bytes": 833711
+    },
+    "textures/forrest_ground_01/forrest_ground_01_normal_gl_1k.webp": {
+      "hash": "266f0dd68eaaf0c2",
+      "bytes": 593050
+    },
+    "textures/forrest_ground_01/forrest_ground_01_orm_1k.jpg": {
+      "hash": "22eb09a2ed951377",
+      "bytes": 296969
+    },
+    "textures/garage/bay_exterior_vista.webp": {
+      "hash": "b3f5278e3f545add",
+      "bytes": 276214
+    },
+    "textures/garage/brushed_steel_alb.webp": {
+      "hash": "f3c6bacbc0b86e88",
+      "bytes": 41916
+    },
+    "textures/garage/brushed_steel_arm.webp": {
+      "hash": "c8a04c2edc679867",
+      "bytes": 8000
+    },
+    "textures/garage/brushed_steel_nrm.webp": {
+      "hash": "07f379b2fbfae927",
+      "bytes": 192546
+    },
+    "textures/garage/clay_verge_alb.webp": {
+      "hash": "f02430ab634f6fb0",
+      "bytes": 224828
+    },
+    "textures/garage/clay_verge_arm.webp": {
+      "hash": "899859902d5cf4c1",
+      "bytes": 25178
+    },
+    "textures/garage/clay_verge_nrm.webp": {
+      "hash": "1a2ec7ccfd3d1ab6",
+      "bytes": 469392
+    },
+    "textures/garage/concrete_floor_alb.webp": {
+      "hash": "a35e592702cb9c15",
+      "bytes": 67320
+    },
+    "textures/garage/concrete_floor_arm.webp": {
+      "hash": "1398268912ba4474",
+      "bytes": 7176
+    },
+    "textures/garage/concrete_floor_nrm.webp": {
+      "hash": "67f544c1bf0bc117",
+      "bytes": 239376
+    },
+    "textures/garage/cork_board_alb.webp": {
+      "hash": "0e8b362d6882d4e6",
+      "bytes": 308502
+    },
+    "textures/garage/cork_board_arm.webp": {
+      "hash": "c04b65db5aaae4ef",
+      "bytes": 46684
+    },
+    "textures/garage/cork_board_nrm.webp": {
+      "hash": "9491c921f3897752",
+      "bytes": 543762
+    },
+    "textures/garage/corrugated_wall_alb.webp": {
+      "hash": "2d52a2e3d30eec99",
+      "bytes": 10230
+    },
+    "textures/garage/corrugated_wall_arm.webp": {
+      "hash": "d05e8a9537cf38ed",
+      "bytes": 8928
+    },
+    "textures/garage/corrugated_wall_nrm.webp": {
+      "hash": "e123d9456ee046d3",
+      "bytes": 73072
+    },
+    "textures/garage/flyer_bowl.webp": {
+      "hash": "8cd09116404f39f5",
+      "bytes": 46666
+    },
+    "textures/garage/flyer_figure8.webp": {
+      "hash": "b5de85e10c762a77",
+      "bytes": 54082
+    },
+    "textures/garage/flyer_oval.webp": {
+      "hash": "da0bc1584c92c572",
+      "bytes": 54920
+    },
+    "textures/garage/flyer_practice.webp": {
+      "hash": "1f96506b1054ac1b",
+      "bytes": 33744
+    },
+    "textures/garage/oak_wood_alb.webp": {
+      "hash": "d43a48d8908ceec7",
+      "bytes": 155232
+    },
+    "textures/garage/oak_wood_arm.webp": {
+      "hash": "90389763f4802482",
+      "bytes": 18698
+    },
+    "textures/garage/oak_wood_nrm.webp": {
+      "hash": "ca14cd60e0e00540",
+      "bytes": 344894
+    },
+    "textures/garage/placerville_topo_map.webp": {
+      "hash": "4d63078a46891732",
+      "bytes": 242876
+    },
+    "textures/garage/polaroid_damp.webp": {
+      "hash": "cc93f548dd290b7a",
+      "bytes": 53052
+    },
+    "textures/garage/polaroid_dry.webp": {
+      "hash": "e3a641610cf72e7e",
+      "bytes": 41870
+    },
+    "textures/garage/polaroid_rain.webp": {
+      "hash": "1fb05844c6fc75a2",
+      "bytes": 50394
+    },
+    "textures/garage/polaroid_wet.webp": {
+      "hash": "33548f838f45df92",
+      "bytes": 52900
+    },
+    "textures/garage/sign_caution.webp": {
+      "hash": "3e1333df139c83b3",
+      "bytes": 42934
+    },
+    "textures/garage/sign_oil.webp": {
+      "hash": "1de0a36351679b45",
+      "bytes": 49498
+    },
+    "textures/garage/sign_racefab.webp": {
+      "hash": "565ed23e2012283e",
+      "bytes": 43138
+    },
+    "textures/garage/sign_records.webp": {
+      "hash": "8ba44a7779a9a568",
+      "bytes": 36606
+    },
+    "textures/hdri/placerville_clean_1k.hdr": {
+      "hash": "8da49e05548fd152",
+      "bytes": 839606
+    },
+    "textures/hotspot/armor_bolts_albedo.webp": {
+      "hash": "a3870ca77285f2e6",
+      "bytes": 61646
+    },
+    "textures/hotspot/armor_bolts_normal.webp": {
+      "hash": "c7997c5ad52faccb",
+      "bytes": 143504
+    },
+    "textures/hotspot/armor_bolts_orm.webp": {
+      "hash": "44f83ef69a125b09",
+      "bytes": 36618
+    },
+    "textures/hotspot/diamond_tread_albedo.webp": {
+      "hash": "5efcddb458559515",
+      "bytes": 109000
+    },
+    "textures/hotspot/diamond_tread_normal.webp": {
+      "hash": "56ed19a67845cbff",
+      "bytes": 215968
+    },
+    "textures/hotspot/diamond_tread_orm.webp": {
+      "hash": "246e62e5ffe22d6e",
+      "bytes": 63460
+    },
+    "textures/hotspot/fairgrounds_corrugated_albedo.webp": {
+      "hash": "aa2d9f2b4dc8ac31",
+      "bytes": 123658
+    },
+    "textures/hotspot/fairgrounds_corrugated_normal.webp": {
+      "hash": "894e6533e120e93e",
+      "bytes": 254114
+    },
+    "textures/hotspot/fairgrounds_corrugated_orm.webp": {
+      "hash": "1042f758f4d20834",
+      "bytes": 59708
+    },
+    "textures/hotspot/fairgrounds_timber_albedo.webp": {
+      "hash": "b9db5e98214b8924",
+      "bytes": 160818
+    },
+    "textures/hotspot/fairgrounds_timber_normal.webp": {
+      "hash": "122f62a3931ca53a",
+      "bytes": 273608
+    },
+    "textures/hotspot/fairgrounds_timber_orm.webp": {
+      "hash": "97226da83a07dd79",
+      "bytes": 94600
+    },
+    "textures/hotspot/gunmetal_forged_albedo.webp": {
+      "hash": "8cae632bbd4f39ca",
+      "bytes": 53272
+    },
+    "textures/hotspot/gunmetal_forged_normal.webp": {
+      "hash": "0d019f402893f1d6",
+      "bytes": 93130
+    },
+    "textures/hotspot/gunmetal_forged_orm.webp": {
+      "hash": "b6fd1ef120eea34d",
+      "bytes": 26880
+    },
+    "textures/hotspot/tanker_stainless_albedo.webp": {
+      "hash": "c5ad475549109dcf",
+      "bytes": 70340
+    },
+    "textures/hotspot/tanker_stainless_normal.webp": {
+      "hash": "c0c363e191f7a602",
+      "bytes": 136654
+    },
+    "textures/hotspot/tanker_stainless_orm.webp": {
+      "hash": "701f48b6eafe44bc",
+      "bytes": 43096
+    },
+    "textures/impostors/cedar_alb.webp": {
+      "hash": "c73fd8f6e14bd112",
+      "bytes": 1321532
+    },
+    "textures/impostors/cedar_nrm_ao.webp": {
+      "hash": "60e51b20c751f150",
+      "bytes": 1110252
+    },
+    "textures/impostors/cedar_sss.webp": {
+      "hash": "169b5be0c1641b23",
+      "bytes": 292684
+    },
+    "textures/impostors/douglas_fir_alb.webp": {
+      "hash": "c224e78f8d5961d5",
+      "bytes": 1228692
+    },
+    "textures/impostors/douglas_fir_nrm_ao.webp": {
+      "hash": "23c40691234866c8",
+      "bytes": 988740
+    },
+    "textures/impostors/douglas_fir_sss.webp": {
+      "hash": "a9c3b4c09464bccc",
+      "bytes": 268944
+    },
+    "textures/impostors/golden_oak_alb.webp": {
+      "hash": "c91771c328f046c6",
+      "bytes": 1370102
+    },
+    "textures/impostors/golden_oak_nrm_ao.webp": {
+      "hash": "c80a50b2cb84152e",
+      "bytes": 1277750
+    },
+    "textures/impostors/golden_oak_sss.webp": {
+      "hash": "93fbf29e21e9dd43",
+      "bytes": 346278
+    },
+    "textures/impostors/impostor_meta.json": {
+      "hash": "e37e4ade48239e55",
+      "bytes": 3673
+    },
+    "textures/impostors/oak_alb.webp": {
+      "hash": "1bf8f4d2c2ebb02d",
+      "bytes": 1395756
+    },
+    "textures/impostors/oak_nrm_ao.webp": {
+      "hash": "8df87d37f6d790ea",
+      "bytes": 1252836
+    },
+    "textures/impostors/oak_sss.webp": {
+      "hash": "44350e1c90ccae86",
+      "bytes": 330328
+    },
+    "textures/impostors/pine_alb.webp": {
+      "hash": "b796ded087ad8418",
+      "bytes": 1307174
+    },
+    "textures/impostors/pine_nrm_ao.webp": {
+      "hash": "92043e6e05cd9d18",
+      "bytes": 1171692
+    },
+    "textures/impostors/pine_sss.webp": {
+      "hash": "851501a997ebc946",
+      "bytes": 318922
+    },
+    "textures/impostors/pine_wide_alb.webp": {
+      "hash": "e189e99b9e5dbc82",
+      "bytes": 1472960
+    },
+    "textures/impostors/pine_wide_nrm_ao.webp": {
+      "hash": "d1357e3342a03d3b",
+      "bytes": 1282986
+    },
+    "textures/impostors/pine_wide_sss.webp": {
+      "hash": "6246a7b2437e3452",
+      "bytes": 351866
+    },
+    "textures/infield/water_tanker_stainless_1k.webp": {
+      "hash": "f83010865cb2eb96",
+      "bytes": 166572
+    },
+    "textures/metal_plate/metal_plate_albedo_1k.jpg": {
+      "hash": "c6b6739eac2c75cc",
+      "bytes": 692234
+    },
+    "textures/metal_plate/metal_plate_orm_1k.jpg": {
+      "hash": "fc4708b6700a2cc3",
+      "bytes": 1004043
+    },
+    "textures/metal_plate/metal_plate_steel_s15_1k.jpg": {
+      "hash": "690baf8a5b717ad6",
+      "bytes": 228722
+    },
+    "textures/metal_plate_02/metal_plate_02_albedo_1k.jpg": {
+      "hash": "6e80877d0e9d5973",
+      "bytes": 625917
+    },
+    "textures/metal_plate_02/metal_plate_02_orm_1k.jpg": {
+      "hash": "e099a8385d53f4a5",
+      "bytes": 1075839
+    },
+    "textures/metal_plate_02/metal_plate_02_steel_s14_1k.jpg": {
+      "hash": "ea78e2fd598aa535",
+      "bytes": 227078
+    },
+    "textures/metal_plate_02/metal_plate_02_steel_s14_1k_dark_gunmetal.jpg": {
+      "hash": "7680dc383b4e37a9",
+      "bytes": 104124
+    },
+    "textures/metal_plate_02/metal_plate_02_steel_s14_1k_heat_darkened_steel_v10.jpg": {
+      "hash": "0977d296abbd3fdc",
+      "bytes": 167705
+    },
+    "textures/metal_plate_02/metal_plate_02_steel_s14_1k_matte_charcoal.jpg": {
+      "hash": "594e8e4fd020621b",
+      "bytes": 81081
+    },
+    "textures/metal_plate_02/metal_plate_02_steel_s14_1k_satin_charcoal_v10.jpg": {
+      "hash": "13e9341fb6f26af2",
+      "bytes": 109620
+    },
+    "textures/metal_plate_02/metal_plate_02_steel_s14_1k_weathered_gunmetal_v10.jpg": {
+      "hash": "a2022afdcafc9b76",
+      "bytes": 146221
+    },
+    "textures/mud_forest/mud_forest_albedo_1k.jpg": {
+      "hash": "6b874ef298dd0667",
+      "bytes": 952076
+    },
+    "textures/mud_forest/mud_forest_normal_gl_1k.webp": {
+      "hash": "6b4bb8ea54106ae3",
+      "bytes": 656198
+    },
+    "textures/mud_forest/mud_forest_orm_1k.jpg": {
+      "hash": "5c2e4a8ab7146f98",
+      "bytes": 829634
+    },
+    "textures/pine_bark/pine_bark_albedo_1k.jpg": {
+      "hash": "89ddfbff0388d30c",
+      "bytes": 837641
+    },
+    "textures/pine_bark/pine_bark_normal_gl_1k.webp": {
+      "hash": "7a7a60c2232c18b2",
+      "bytes": 460736
+    },
+    "textures/pine_bark/pine_bark_orm_1k.jpg": {
+      "hash": "1ba20ec25c9f4332",
+      "bytes": 810100
+    },
+    "textures/red_dirt_mud_01/red_dirt_mud_01_albedo_1k.jpg": {
+      "hash": "c3ac7c922bb5a8e3",
+      "bytes": 935891
+    },
+    "textures/red_dirt_mud_01/red_dirt_mud_01_disp_1k.jpg": {
+      "hash": "1f668c23d57432fc",
+      "bytes": 119883
+    },
+    "textures/red_dirt_mud_01/red_dirt_mud_01_normal_gl_1k.webp": {
+      "hash": "46ebefaa1f24f018",
+      "bytes": 455508
+    },
+    "textures/red_dirt_mud_01/red_dirt_mud_01_orm_1k.jpg": {
+      "hash": "748abbee5c017446",
+      "bytes": 443264
+    },
+    "textures/rock_boulder_dry/rock_boulder_dry_albedo_1k.jpg": {
+      "hash": "20f653a42fb24f42",
+      "bytes": 859211
+    },
+    "textures/rock_boulder_dry/rock_boulder_dry_normal_gl_1k.webp": {
+      "hash": "09309f09749959b4",
+      "bytes": 220752
+    },
+    "textures/rock_boulder_dry/rock_boulder_dry_orm_1k.jpg": {
+      "hash": "350d01c63afc01cd",
+      "bytes": 784728
+    },
+    "textures/rusty_metal_04/rusty_metal_04_albedo_1k.jpg": {
+      "hash": "37c6757c5b6b2229",
+      "bytes": 938338
+    },
+    "textures/rusty_metal_04/rusty_metal_04_orm_1k.jpg": {
+      "hash": "b040e35ed5e885d0",
+      "bytes": 787679
+    },
+    "textures/rusty_metal_04/rusty_metal_04_steel_s68_1k.jpg": {
+      "hash": "33a5fe78dc7a44e0",
+      "bytes": 389145
+    },
+    "textures/rusty_metal_04/rusty_metal_04_steel_s68_1k_dark_iron.jpg": {
+      "hash": "5700078b2dbd3fda",
+      "bytes": 127135
+    },
+    "textures/rusty_metal_04/rusty_metal_04_steel_s68_1k_weathered_iron_v10.jpg": {
+      "hash": "cc9d42c9cd13332c",
+      "bytes": 153281
+    },
+    "textures/sky/sierra_golden_sky_2k.webp": {
+      "hash": "22204388717359c7",
+      "bytes": 105988
+    },
+    "textures/snowrunner_mud/rut_track_albedo_1k.webp": {
+      "hash": "2041611e379af2fe",
+      "bytes": 372372
+    },
+    "textures/snowrunner_mud/rut_track_disp_1k.webp": {
+      "hash": "1c4100f46b41b597",
+      "bytes": 363208
+    },
+    "textures/snowrunner_mud/rut_track_normal_gl_1k.webp": {
+      "hash": "e95b1a09364e3df2",
+      "bytes": 461544
+    },
+    "textures/snowrunner_mud/sculpted_mud_albedo_1k.webp": {
+      "hash": "7945726def786da7",
+      "bytes": 46626
+    },
+    "textures/snowrunner_mud/sculpted_mud_disp_1k.webp": {
+      "hash": "ccf45754351101c6",
+      "bytes": 255668
+    },
+    "textures/snowrunner_mud/sculpted_mud_normal_gl_1k.webp": {
+      "hash": "92ee52bbeef97edc",
+      "bytes": 499040
+    },
+    "textures/snowrunner_mud/sculpted_mud_orm_1k.webp": {
+      "hash": "c2ebe3f388d5d495",
+      "bytes": 258886
+    },
+    "textures/snowrunner_mud/snowrunner_mud_albedo_1k.webp": {
+      "hash": "1593e9dd8eb47348",
+      "bytes": 407502
+    },
+    "textures/snowrunner_mud/snowrunner_mud_disp_1k.webp": {
+      "hash": "e2c17ea4cf913f9a",
+      "bytes": 579140
+    },
+    "textures/snowrunner_mud/snowrunner_mud_normal_gl_1k.webp": {
+      "hash": "ae35059d879443d9",
+      "bytes": 672428
+    },
+    "textures/snowrunner_mud/snowrunner_mud_orm_1k.webp": {
+      "hash": "02637bdfd5837873",
+      "bytes": 571776
+    },
+    "textures/stony_dirt_path/stony_dirt_path_albedo_1k.jpg": {
+      "hash": "a662000ff3f7f64e",
+      "bytes": 1234067
+    },
+    "textures/stony_dirt_path/stony_dirt_path_normal_gl_1k.webp": {
+      "hash": "d206731550f9d4af",
+      "bytes": 619384
+    },
+    "textures/stony_dirt_path/stony_dirt_path_orm_1k.jpg": {
+      "hash": "e38820894100350d",
+      "bytes": 848546
+    },
+    "textures/terrain_v4/cracked_tarmac_albh_1k.webp": {
+      "hash": "1e57cf4df137bc5d",
+      "bytes": 1415026
+    },
+    "textures/terrain_v4/cracked_tarmac_nra_1k.webp": {
+      "hash": "38d6f7a45992da78",
+      "bytes": 1527468
+    },
+    "textures/terrain_v4/dry_brown_loam_albh_1k.webp": {
+      "hash": "964f6329897b0253",
+      "bytes": 1401654
+    },
+    "textures/terrain_v4/dry_brown_loam_nra_1k.webp": {
+      "hash": "1218ac577a9cd4b2",
+      "bytes": 1467098
+    },
+    "textures/terrain_v4/golden_sand_albh_1k.webp": {
+      "hash": "7ecdf07495c14066",
+      "bytes": 1446084
+    },
+    "textures/terrain_v4/golden_sand_nra_1k.webp": {
+      "hash": "3e7c071fbfd34b37",
+      "bytes": 1520654
+    },
+    "textures/terrain_v4/meadow_grass_albh_1k.webp": {
+      "hash": "6f2146482455ac82",
+      "bytes": 1542820
+    },
+    "textures/terrain_v4/meadow_grass_nra_1k.webp": {
+      "hash": "249446a108aadb05",
+      "bytes": 1564744
+    },
+    "textures/terrain_v4/rut_mud_albh_1k.webp": {
+      "hash": "826903a2264b27ae",
+      "bytes": 1144628
+    },
+    "textures/terrain_v4/rut_mud_nra_1k.webp": {
+      "hash": "fcd1358abb3ebefa",
+      "bytes": 1310758
+    },
+    "textures/ui/garage-bg.webp": {
+      "hash": "cb9ddb6da7eb114a",
+      "bytes": 170932
+    },
+    "textures/ui/placerville-map.webp": {
+      "hash": "95cd57dd6bc9b534",
+      "bytes": 102984
+    },
+    "textures/vehicles/asti-89/hero.webp": {
+      "hash": "2ed7267cd3176b67",
+      "bytes": 225022
+    },
+    "textures/vehicles/asti-89/thumb.webp": {
+      "hash": "31033d39cebe2e6f",
+      "bytes": 24796
+    },
+    "textures/vehicles/bison-v8-74/decal.webp": {
+      "hash": "aa446554d2cf8a2a",
+      "bytes": 14774
+    },
+    "textures/vehicles/bison-v8-74/hero.webp": {
+      "hash": "fcc5da3048048ea6",
+      "bytes": 110160
+    },
+    "textures/vehicles/bison-v8-74/paint_alb.webp": {
+      "hash": "45c25a187b6b2cf2",
+      "bytes": 35914
+    },
+    "textures/vehicles/bison-v8-74/paint_arm.webp": {
+      "hash": "7ce7fa785df54156",
+      "bytes": 8398
+    },
+    "textures/vehicles/bison-v8-74/paint_nrm.webp": {
+      "hash": "7106f7d3cfab40c5",
+      "bytes": 34264
+    },
+    "textures/vehicles/bison-v8-74/thumb.webp": {
+      "hash": "89c250ed57c5c6ad",
+      "bytes": 18886
+    },
+    "textures/vehicles/dune-viper-92/decal.webp": {
+      "hash": "4e7bab120cff9a40",
+      "bytes": 9126
+    },
+    "textures/vehicles/dune-viper-92/hero.webp": {
+      "hash": "fa441bd62774e1ad",
+      "bytes": 107716
+    },
+    "textures/vehicles/dune-viper-92/paint_alb.webp": {
+      "hash": "01dda58036b47c55",
+      "bytes": 20428
+    },
+    "textures/vehicles/dune-viper-92/paint_arm.webp": {
+      "hash": "fa8ea9517f59c496",
+      "bytes": 4894
+    },
+    "textures/vehicles/dune-viper-92/paint_nrm.webp": {
+      "hash": "1d7b59ff951bf152",
+      "bytes": 17636
+    },
+    "textures/vehicles/dune-viper-92/thumb.webp": {
+      "hash": "2cee3e9f9a4b6b85",
+      "bytes": 19370
+    },
+    "textures/vehicles/ironclad-v8/decal.webp": {
+      "hash": "20d9e08b5f4b728b",
+      "bytes": 8840
+    },
+    "textures/vehicles/ironclad-v8/hero.webp": {
+      "hash": "803b70b9be7f0a3f",
+      "bytes": 120024
+    },
+    "textures/vehicles/ironclad-v8/paint_alb.webp": {
+      "hash": "20b381dd9634fc4b",
+      "bytes": 145716
+    },
+    "textures/vehicles/ironclad-v8/paint_arm.webp": {
+      "hash": "6565ac9e0bbddc7b",
+      "bytes": 89248
+    },
+    "textures/vehicles/ironclad-v8/paint_nrm.webp": {
+      "hash": "231e043fd8653dc6",
+      "bytes": 79448
+    },
+    "textures/vehicles/ironclad-v8/thumb.webp": {
+      "hash": "4e0954ac5b105ed2",
+      "bytes": 20350
+    },
+    "textures/vehicles/shared/armor_alb.webp": {
+      "hash": "33e062cce480c18b",
+      "bytes": 45906
+    },
+    "textures/vehicles/shared/armor_arm.webp": {
+      "hash": "6f7e32a5f017b511",
+      "bytes": 16280
+    },
+    "textures/vehicles/shared/armor_nrm.webp": {
+      "hash": "7ea0d60fe17d2276",
+      "bytes": 185306
+    },
+    "textures/vehicles/shared/coach-albedo.webp": {
+      "hash": "6ba0ae3780d45991",
+      "bytes": 279602
+    },
+    "textures/vehicles/shared/coach-normal.webp": {
+      "hash": "f44e0f2da1734810",
+      "bytes": 125518
+    },
+    "textures/vehicles/shared/coach-orm.webp": {
+      "hash": "45fabd36a67d96e4",
+      "bytes": 81174
+    },
+    "textures/vehicles/shared/mill.webp": {
+      "hash": "4fb1edda2d44372f",
+      "bytes": 66652
+    },
+    "textures/vehicles/shared/oxblood.webp": {
+      "hash": "57e701dd74a80d8b",
+      "bytes": 46840
+    },
+    "textures/vehicles/shared/tread.webp": {
+      "hash": "5113165e1c86be5b",
+      "bytes": 94664
+    },
+    "textures/vehicles/sierra-4x4/decal.webp": {
+      "hash": "6cdab4b88140c829",
+      "bytes": 9790
+    },
+    "textures/vehicles/sierra-4x4/hero.webp": {
+      "hash": "b1ae4c8d08bc67a8",
+      "bytes": 117952
+    },
+    "textures/vehicles/sierra-4x4/paint_alb.webp": {
+      "hash": "1ede7cb2e1c4f891",
+      "bytes": 95152
+    },
+    "textures/vehicles/sierra-4x4/paint_arm.webp": {
+      "hash": "3db0008614696dd6",
+      "bytes": 7764
+    },
+    "textures/vehicles/sierra-4x4/paint_nrm.webp": {
+      "hash": "6e7fbcc9c42569a1",
+      "bytes": 37878
+    },
+    "textures/vehicles/sierra-4x4/thumb.webp": {
+      "hash": "f422dde325618543",
+      "bytes": 19824
+    },
+    "textures/vehicles/valkyrie-85/decal.webp": {
+      "hash": "d7b5022ca82756bd",
+      "bytes": 13936
+    },
+    "textures/vehicles/valkyrie-85/hero.webp": {
+      "hash": "cda8788b9f7a875e",
+      "bytes": 121612
+    },
+    "textures/vehicles/valkyrie-85/paint_alb.webp": {
+      "hash": "30907bb1c677ae71",
+      "bytes": 122680
+    },
+    "textures/vehicles/valkyrie-85/paint_arm.webp": {
+      "hash": "f727e7f36e9cbf3f",
+      "bytes": 43526
+    },
+    "textures/vehicles/valkyrie-85/paint_nrm.webp": {
+      "hash": "5649ede013904483",
+      "bytes": 50284
+    },
+    "textures/vehicles/valkyrie-85/thumb.webp": {
+      "hash": "d437ef7668052c27",
+      "bytes": 20450
+    },
+    "textures/weathered_brown_planks/weathered_brown_planks_albedo_1k.jpg": {
+      "hash": "94833feda44e025a",
+      "bytes": 226049
+    },
+    "textures/weathered_brown_planks/weathered_brown_planks_normal_gl_1k.webp": {
+      "hash": "f46906f10081dc21",
+      "bytes": 308466
+    },
+    "textures/weathered_brown_planks/weathered_brown_planks_orm_1k.jpg": {
+      "hash": "a428a3a6f89f7bb5",
+      "bytes": 204214
+    },
+    "audio-samples/aero_wind_rush_loop.mp3": {
+      "hash": "f73dc6e157f35afb",
+      "bytes": 27765
+    },
+    "audio-samples/backfire_pop_1.mp3": {
+      "hash": "84ada401d55bde2c",
+      "bytes": 4364
+    },
+    "audio-samples/backfire_pop_2.mp3": {
+      "hash": "cb3d13448ae035ac",
+      "bytes": 4940
+    },
+    "audio-samples/brake_lockup_crunch_1.mp3": {
+      "hash": "e7e42963ca07873f",
+      "bytes": 8152
+    },
+    "audio-samples/brake_lockup_crunch_2.mp3": {
+      "hash": "dffc16f141bfe6d1",
+      "bytes": 8359
+    },
+    "audio-samples/brake_pad_grind_loop.mp3": {
+      "hash": "35a0ca4b17ef7970",
+      "bytes": 12692
+    },
+    "audio-samples/brake_squeal_loop.mp3": {
+      "hash": "696988a2f2a97880",
+      "bytes": 21866
+    },
+    "audio-samples/bumper_drag_loop.mp3": {
+      "hash": "5d2584dd22e18fd2",
+      "bytes": 17310
+    },
+    "audio-samples/cabin_chassis_rumble_loop.mp3": {
+      "hash": "dafe8c6660a43cae",
+      "bytes": 41193
+    },
+    "audio-samples/cessna_prop_loop.mp3": {
+      "hash": "d0746d835b344d88",
+      "bytes": 39299
+    },
+    "audio-samples/chassis_creak_1.mp3": {
+      "hash": "824e4442be7db80f",
+      "bytes": 7697
+    },
+    "audio-samples/compressor_loop.mp3": {
+      "hash": "19e6e5ad6cfcd564",
+      "bytes": 24812
+    },
+    "audio-samples/crash_concrete_1.mp3": {
+      "hash": "a55f32a00b5ed4c4",
+      "bytes": 6090
+    },
+    "audio-samples/crash_concrete_2.mp3": {
+      "hash": "e0d65b670a547a5b",
+      "bytes": 6194
+    },
+    "audio-samples/crash_hay_1.mp3": {
+      "hash": "280aa41ae81c833a",
+      "bytes": 12665
+    },
+    "audio-samples/crash_metal_heavy_1.mp3": {
+      "hash": "ff3a5c784982c0f0",
+      "bytes": 5801
+    },
+    "audio-samples/crash_metal_heavy_2.mp3": {
+      "hash": "f5fbbfec2acaa723",
+      "bytes": 6063
+    },
+    "audio-samples/crash_metal_heavy_3.mp3": {
+      "hash": "5d4137e40ee6ece2",
+      "bytes": 5987
+    },
+    "audio-samples/crash_metal_light_1.mp3": {
+      "hash": "bb0aa365c699669f",
+      "bytes": 2702
+    },
+    "audio-samples/crash_metal_light_2.mp3": {
+      "hash": "b826b48b1d617ea4",
+      "bytes": 3016
+    },
+    "audio-samples/crash_metal_med_1.mp3": {
+      "hash": "1e91746d04a49baa",
+      "bytes": 4676
+    },
+    "audio-samples/crash_metal_med_2.mp3": {
+      "hash": "1a4d70876cf90a47",
+      "bytes": 5197
+    },
+    "audio-samples/crash_post_wood_1.mp3": {
+      "hash": "472a9afc07a4e670",
+      "bytes": 4990
+    },
+    "audio-samples/crash_post_wood_2.mp3": {
+      "hash": "e159d03782081ed1",
+      "bytes": 6764
+    },
+    "audio-samples/crash_skidplate_1.mp3": {
+      "hash": "5cd3c6f3cb726a63",
+      "bytes": 6534
+    },
+    "audio-samples/crash_skidplate_2.mp3": {
+      "hash": "23a6ac6cb358b06e",
+      "bytes": 6429
+    },
+    "audio-samples/crash_steel_struct_1.mp3": {
+      "hash": "880eca18f70fa020",
+      "bytes": 5041
+    },
+    "audio-samples/crash_steel_struct_2.mp3": {
+      "hash": "db9448b2bd8c79cb",
+      "bytes": 5354
+    },
+    "audio-samples/crash_tyre_1.mp3": {
+      "hash": "fba84b29a3b3f55d",
+      "bytes": 4337
+    },
+    "audio-samples/crash_tyre_2.mp3": {
+      "hash": "016e4cc172ca8b7a",
+      "bytes": 4883
+    },
+    "audio-samples/damper_whoosh_1.mp3": {
+      "hash": "6592b290ae8db0fd",
+      "bytes": 4368
+    },
+    "audio-samples/damper_whoosh_2.mp3": {
+      "hash": "6808a141cc0409dd",
+      "bytes": 3222
+    },
+    "audio-samples/debris_metal_tail_1.mp3": {
+      "hash": "0782b37cc89b8603",
+      "bytes": 6955
+    },
+    "audio-samples/debris_metal_tail_2.mp3": {
+      "hash": "92d8018693443c78",
+      "bytes": 7162
+    },
+    "audio-samples/eng_asti_decel.mp3": {
+      "hash": "b81d2cb7777a77ba",
+      "bytes": 20915
+    },
+    "audio-samples/eng_asti_idle.mp3": {
+      "hash": "2c8b03967e60397a",
+      "bytes": 22929
+    },
+    "audio-samples/eng_asti_mid.mp3": {
+      "hash": "deb4a1b2e046799e",
+      "bytes": 21179
+    },
+    "audio-samples/eng_asti_rev.mp3": {
+      "hash": "e7e4807c127c4fa6",
+      "bytes": 23567
+    },
+    "audio-samples/eng_bison_decel.mp3": {
+      "hash": "9b4c0902cec6f5df",
+      "bytes": 20094
+    },
+    "audio-samples/eng_bison_idle.mp3": {
+      "hash": "8b2581fddd791418",
+      "bytes": 21862
+    },
+    "audio-samples/eng_bison_mid.mp3": {
+      "hash": "c6c351c08e71dcbe",
+      "bytes": 22821
+    },
+    "audio-samples/eng_bison_rev.mp3": {
+      "hash": "efcf3e9f9c49fb11",
+      "bytes": 22187
+    },
+    "audio-samples/eng_ironclad_decel.mp3": {
+      "hash": "d6d20e1c9eea016c",
+      "bytes": 20810
+    },
+    "audio-samples/eng_ironclad_idle.mp3": {
+      "hash": "0fffcb12630c9698",
+      "bytes": 23121
+    },
+    "audio-samples/eng_ironclad_mid.mp3": {
+      "hash": "33c2a372d399b2d0",
+      "bytes": 23760
+    },
+    "audio-samples/eng_ironclad_rev.mp3": {
+      "hash": "30a067129fa64d66",
+      "bytes": 23624
+    },
+    "audio-samples/eng_sierra_decel.mp3": {
+      "hash": "ec48709a92e90faa",
+      "bytes": 23284
+    },
+    "audio-samples/eng_sierra_idle.mp3": {
+      "hash": "c0c32aed2e16d52b",
+      "bytes": 22709
+    },
+    "audio-samples/eng_sierra_mid.mp3": {
+      "hash": "dda2c69004166287",
+      "bytes": 22763
+    },
+    "audio-samples/eng_sierra_rev.mp3": {
+      "hash": "c81b923d6a887f55",
+      "bytes": 22398
+    },
+    "audio-samples/eng_valkyrie_decel.mp3": {
+      "hash": "b2af11a794716ce5",
+      "bytes": 23860
+    },
+    "audio-samples/eng_valkyrie_idle.mp3": {
+      "hash": "858adeecbe33662f",
+      "bytes": 24590
+    },
+    "audio-samples/eng_valkyrie_mid.mp3": {
+      "hash": "7d6bc4a1590b66cd",
+      "bytes": 21367
+    },
+    "audio-samples/eng_valkyrie_rev.mp3": {
+      "hash": "1ed38bb484dbdb35",
+      "bytes": 23079
+    },
+    "audio-samples/eng_viper_decel.mp3": {
+      "hash": "b1ac4b73599420c8",
+      "bytes": 25324
+    },
+    "audio-samples/eng_viper_idle.mp3": {
+      "hash": "c3c9312d5dd879e8",
+      "bytes": 23295
+    },
+    "audio-samples/eng_viper_mid.mp3": {
+      "hash": "557e1967aa505f8a",
+      "bytes": 23812
+    },
+    "audio-samples/eng_viper_rev.mp3": {
+      "hash": "e413dca1aa7d3908",
+      "bytes": 25167
+    },
+    "audio-samples/engine_seize_1.mp3": {
+      "hash": "59bc1c1a130d39de",
+      "bytes": 12592
+    },
+    "audio-samples/env_arena_crowd_loop.mp3": {
+      "hash": "ea8ef97a7a49c209",
+      "bytes": 48078
+    },
+    "audio-samples/env_crowd_gasp_1.mp3": {
+      "hash": "76834e0bfe10fa23",
+      "bytes": 26355
+    },
+    "audio-samples/env_garage_ambience_loop.mp3": {
+      "hash": "b1921cdd471b3803",
+      "bytes": 60226
+    },
+    "audio-samples/env_night_crickets_loop.mp3": {
+      "hash": "910c0f76115603ed",
+      "bytes": 58197
+    },
+    "audio-samples/env_valley_wind_calm_loop.mp3": {
+      "hash": "0652d172ccd5a359",
+      "bytes": 51924
+    },
+    "audio-samples/flat_tyre_rim_loop.mp3": {
+      "hash": "8193a1b824b1923a",
+      "bytes": 46831
+    },
+    "audio-samples/garage_latch_1.mp3": {
+      "hash": "b50dc7a46465e8f2",
+      "bytes": 5432
+    },
+    "audio-samples/garage_paper_1.mp3": {
+      "hash": "9c6b85309ea730f6",
+      "bytes": 5723
+    },
+    "audio-samples/garage_paper_2.mp3": {
+      "hash": "2029368621d11063",
+      "bytes": 6428
+    },
+    "audio-samples/garage_pin_1.mp3": {
+      "hash": "263bf8f7372ff2b9",
+      "bytes": 2596
+    },
+    "audio-samples/garage_pin_2.mp3": {
+      "hash": "fb2500c1d8d889f9",
+      "bytes": 3091
+    },
+    "audio-samples/garage_rev_1.mp3": {
+      "hash": "54472d2ffa9ccddd",
+      "bytes": 25866
+    },
+    "audio-samples/garage_rev_2.mp3": {
+      "hash": "4e35496d6ef2f77b",
+      "bytes": 23911
+    },
+    "audio-samples/garage_stamp_1.mp3": {
+      "hash": "8c2da17424313514",
+      "bytes": 3949
+    },
+    "audio-samples/garage_stamp_2.mp3": {
+      "hash": "aa6478eae820884a",
+      "bytes": 3844
+    },
+    "audio-samples/gear_shift_clunk_1.mp3": {
+      "hash": "497b63c65b836881",
+      "bytes": 2060
+    },
+    "audio-samples/glass_crack_1.mp3": {
+      "hash": "271d0a6e0d5f1472",
+      "bytes": 2781
+    },
+    "audio-samples/glass_shatter_1.mp3": {
+      "hash": "e18a9c88a80a9ed2",
+      "bytes": 19995
+    },
+    "audio-samples/glass_shatter_2.mp3": {
+      "hash": "c10e10b1c5cb56a7",
+      "bytes": 13839
+    },
+    "audio-samples/gravel_ping_1.mp3": {
+      "hash": "5e41bd6037a75e85",
+      "bytes": 2676
+    },
+    "audio-samples/gravel_ping_2.mp3": {
+      "hash": "934f669064e95433",
+      "bytes": 3564
+    },
+    "audio-samples/gravel_ping_3.mp3": {
+      "hash": "81e891217060fc5b",
+      "bytes": 3197
+    },
+    "audio-samples/handbrake_pull_1.mp3": {
+      "hash": "98214e7ba5c38999",
+      "bytes": 4992
+    },
+    "audio-samples/horn_loop.mp3": {
+      "hash": "0200a36b3ad63b6e",
+      "bytes": 9592
+    },
+    "audio-samples/hot_exhaust_tick_1.mp3": {
+      "hash": "1f3f2fa313f67760",
+      "bytes": 2260
+    },
+    "audio-samples/hot_exhaust_tick_2.mp3": {
+      "hash": "e5291bfb81e779eb",
+      "bytes": 1946
+    },
+    "audio-samples/lap_bell_1.mp3": {
+      "hash": "714a49209b36239d",
+      "bytes": 7849
+    },
+    "audio-samples/manifest.json": {
+      "hash": "5d14407502cacec3",
+      "bytes": 31581
+    },
+    "audio-samples/mud_squelch_1.mp3": {
+      "hash": "301322cefd2b5ebd",
+      "bytes": 8831
+    },
+    "audio-samples/mud_squelch_2.mp3": {
+      "hash": "2be5ab56d532bee5",
+      "bytes": 7005
+    },
+    "audio-samples/part_plastic_snap_1.mp3": {
+      "hash": "3eb267235b783743",
+      "bytes": 3012
+    },
+    "audio-samples/part_snap_metal_1.mp3": {
+      "hash": "f89053f132653ecc",
+      "bytes": 4185
+    },
+    "audio-samples/part_snap_metal_2.mp3": {
+      "hash": "43dd25f6247dfd3e",
+      "bytes": 4133
+    },
+    "audio-samples/power_asti.mp3": {
+      "hash": "579acb4d2201f918",
+      "bytes": 67628
+    },
+    "audio-samples/power_bison.mp3": {
+      "hash": "3e63e01535dc528d",
+      "bytes": 67628
+    },
+    "audio-samples/power_ironclad.mp3": {
+      "hash": "6ab9968403342020",
+      "bytes": 67628
+    },
+    "audio-samples/power_sierra.mp3": {
+      "hash": "27f8a183d9db6cf3",
+      "bytes": 57260
+    },
+    "audio-samples/power_valkyrie.mp3": {
+      "hash": "ebfd2748e45516cf",
+      "bytes": 67628
+    },
+    "audio-samples/power_viper.mp3": {
+      "hash": "6c8ee8f0522f0007",
+      "bytes": 67628
+    },
+    "audio-samples/powertrains.json": {
+      "hash": "e8d3931f58c8d66a",
+      "bytes": 4026
+    },
+    "audio-samples/radiator_steam_loop.mp3": {
+      "hash": "c162820875634bbd",
+      "bytes": 27471
+    },
+    "audio-samples/rain_cabin_roof_loop.mp3": {
+      "hash": "cea895578947ce5b",
+      "bytes": 50377
+    },
+    "audio-samples/rain_storm_ext_loop.mp3": {
+      "hash": "82e295c9d1813488",
+      "bytes": 93357
+    },
+    "audio-samples/rival_wreck_1.mp3": {
+      "hash": "c7ed46143d798558",
+      "bytes": 16700
+    },
+    "audio-samples/rival_wreck_2.mp3": {
+      "hash": "73587f8da70103b6",
+      "bytes": 11762
+    },
+    "audio-samples/scrape_metal_loop.mp3": {
+      "hash": "f539641552136bcc",
+      "bytes": 20964
+    },
+    "audio-samples/scrape_tyre_loop.mp3": {
+      "hash": "44af8d71e39a346e",
+      "bytes": 22207
+    },
+    "audio-samples/shaft_snap_1.mp3": {
+      "hash": "8c577045a779c71f",
+      "bytes": 4653
+    },
+    "audio-samples/sparks_crackle_loop.mp3": {
+      "hash": "241157508d073ca4",
+      "bytes": 51693
+    },
+    "audio-samples/starter_crank_1.mp3": {
+      "hash": "30a75eed75f5e39f",
+      "bytes": 8299
+    },
+    "audio-samples/stinger_start_beep_1.mp3": {
+      "hash": "eb67041fecd70a8c",
+      "bytes": 2466
+    },
+    "audio-samples/stinger_start_go_1.mp3": {
+      "hash": "61a01aded7c19356",
+      "bytes": 7548
+    },
+    "audio-samples/stinger_takedown_1.mp3": {
+      "hash": "e32496e50035d349",
+      "bytes": 9958
+    },
+    "audio-samples/switch_click_1.mp3": {
+      "hash": "0aa4c82135ef05eb",
+      "bytes": 2466
+    },
+    "audio-samples/thunder_close_1.mp3": {
+      "hash": "a9b15aeafd1e1f96",
+      "bytes": 28620
+    },
+    "audio-samples/thunder_close_2.mp3": {
+      "hash": "a2cc84996cd0f827",
+      "bytes": 33955
+    },
+    "audio-samples/thunder_close_3.mp3": {
+      "hash": "7175e408cb78e04e",
+      "bytes": 33098
+    },
+    "audio-samples/thunder_distant_1.mp3": {
+      "hash": "6d002059586bb0c7",
+      "bytes": 22094
+    },
+    "audio-samples/thunder_distant_2.mp3": {
+      "hash": "9b374f27bef2a0a6",
+      "bytes": 37799
+    },
+    "audio-samples/thunder_distant_3.mp3": {
+      "hash": "bcf738ef863ee716",
+      "bytes": 30310
+    },
+    "audio-samples/transmission_loop.mp3": {
+      "hash": "b36df3dca04c173d",
+      "bytes": 24812
+    },
+    "audio-samples/turbo_flutter_1.mp3": {
+      "hash": "35808d8b7dbc6493",
+      "bytes": 8396
+    },
+    "audio-samples/turbo_flutter_2.mp3": {
+      "hash": "b332145788a492f4",
+      "bytes": 5804
+    },
+    "audio-samples/tyre_blowout_1.mp3": {
+      "hash": "6761ad909b33e402",
+      "bytes": 5903
+    },
+    "audio-samples/tyre_blowout_2.mp3": {
+      "hash": "f151659fefa6e48c",
+      "bytes": 6060
+    },
+    "audio-samples/tyre_roll_dirt_loop.mp3": {
+      "hash": "4172243ff024c7f0",
+      "bytes": 44427
+    },
+    "audio-samples/tyre_roll_tarmac_loop.mp3": {
+      "hash": "5a613b4216909ead",
+      "bytes": 35406
+    },
+    "audio-samples/tyre_skid_grass_loop.mp3": {
+      "hash": "5bb9c2350e4ca869",
+      "bytes": 19158
+    },
+    "audio-samples/tyre_skid_gravel_loop.mp3": {
+      "hash": "44f7254e842e31d6",
+      "bytes": 33806
+    },
+    "audio-samples/tyre_skid_mud_loop.mp3": {
+      "hash": "2a567a497b577603",
+      "bytes": 45105
+    },
+    "audio-samples/tyre_skid_sand_loop.mp3": {
+      "hash": "eb66b1abcba7a0d2",
+      "bytes": 19092
+    },
+    "audio-samples/tyre_skid_snow_loop.mp3": {
+      "hash": "aa61acfea3215cfa",
+      "bytes": 18619
+    },
+    "audio-samples/tyre_skid_soil_loop.mp3": {
+      "hash": "e7f16a734f329102",
+      "bytes": 35876
+    },
+    "audio-samples/tyre_skid_tarmac_loop.mp3": {
+      "hash": "a6bbb79899d6879d",
+      "bytes": 15399
+    },
+    "audio-samples/tyre_skid_water_loop.mp3": {
+      "hash": "f6d965666d603c7d",
+      "bytes": 27709
+    },
+    "audio-samples/tyre_skid_wet_tarmac_loop.mp3": {
+      "hash": "180fcbb205c308d4",
+      "bytes": 28231
+    },
+    "audio-samples/valley_birds_loop.mp3": {
+      "hash": "5125c8057614a8d2",
+      "bytes": 64400
+    },
+    "audio-samples/water_splash_1.mp3": {
+      "hash": "bebf25c8e3f39c8b",
+      "bytes": 18411
+    },
+    "audio-samples/water_splash_2.mp3": {
+      "hash": "5e01259e67505326",
+      "bytes": 19084
+    },
+    "audio-samples/water_spray_loop.mp3": {
+      "hash": "9641c10646e2531d",
+      "bytes": 48328
+    },
+    "audio-samples/wind_storm_pine_loop.mp3": {
+      "hash": "896ad9c6e3f24b8b",
+      "bytes": 42749
+    },
+    "audio-samples/wiper_dry_1.mp3": {
+      "hash": "473ae9a08a95f2a3",
+      "bytes": 5248
+    },
+    "audio-samples/wiper_wet_1.mp3": {
+      "hash": "52eed5749b6c9511",
+      "bytes": 6054
+    },
+    "drive.wasm": {
+      "hash": "577c3be3d3f9d93b",
+      "bytes": 1155746
+    },
+    "build.json": {
+      "hash": "a46a80d2b1595df8",
+      "bytes": 169
+    },
+    "eye.json": {
+      "hash": "95dc4c7c04c74388",
+      "bytes": 186
+    },
+    "rules.json": {
+      "hash": "3322cbad21c1866d",
+      "bytes": 3185
+    },
+    "keyart-loading.jpg": {
+      "hash": "a0e312c5e6bbdc33",
+      "bytes": 458448
+    },
+    "lib/three/build/three.webgpu.js": {
+      "hash": "eafead3154ec0609",
+      "bytes": 1350894
+    },
+    "lib/three/build/three.tsl.js": {
+      "hash": "d8f3cdb8b85b799a",
+      "bytes": 1065544
+    },
+    "lib/three/build/three.core.js": {
+      "hash": "613e370f76638fde",
+      "bytes": 1474799
+    },
+    "loading-renderer.mjs": {
+      "hash": "2b165910e0789044",
+      "bytes": 1355232
+    },
+    "lib/three/examples/jsm/loaders/GLTFLoader.js": {
+      "hash": "532ac726e120039a",
+      "bytes": 119861
+    },
+    "lib/three/examples/jsm/loaders/HDRLoader.js": {
+      "hash": "0986b578f9acd14c",
+      "bytes": 12079
+    },
+    "agent-bridge.mjs": {
+      "hash": "94be7b782c214cf5",
+      "bytes": 8576
+    },
+    "arena-micro-life.mjs": {
+      "hash": "7611674d3c266aa6",
+      "bytes": 43133
+    },
+    "arena-world.mjs": {
+      "hash": "33da93327d1918a9",
+      "bytes": 315644
+    },
+    "asset-cache.mjs": {
+      "hash": "e41805ec8a6929b5",
+      "bytes": 23626
+    },
+    "audio.mjs": {
+      "hash": "491932364c1e036f",
+      "bytes": 92422
+    },
+    "boot-loader.mjs": {
+      "hash": "1a2d05c3d70044bf",
+      "bytes": 14241
+    },
+    "camera-look.mjs": {
+      "hash": "17e3e59cead7bb6b",
+      "bytes": 15362
+    },
+    "car-reflections.mjs": {
+      "hash": "3972a167cf917588",
+      "bytes": 7608
+    },
+    "cockpit-controls.mjs": {
+      "hash": "02a99124c8040318",
+      "bytes": 3207
+    },
+    "cockpit-instruments.mjs": {
+      "hash": "7fdcbaef28c7b54a",
+      "bytes": 4771
+    },
+    "contact-telemetry.mjs": {
+      "hash": "ab4cba781fb0fc4c",
+      "bytes": 2048
+    },
+    "course-bake-worker.mjs": {
+      "hash": "e2c19c49bd6fb7ae",
+      "bytes": 1193
+    },
+    "damage-view.mjs": {
+      "hash": "06dda924f2082181",
+      "bytes": 59155
+    },
+    "derby-pack-view.mjs": {
+      "hash": "b4242cdf0ef7abaf",
+      "bytes": 39050
+    },
+    "destruction-vfx-gpu.mjs": {
+      "hash": "379f8af1fc8ab853",
+      "bytes": 49119
+    },
+    "dev-console.mjs": {
+      "hash": "9c1b3e66d514cbac",
+      "bytes": 69410
+    },
+    "drive-clock.mjs": {
+      "hash": "01beb304473b70e3",
+      "bytes": 30375
+    },
+    "drive-input.mjs": {
+      "hash": "4a01b64ef4acd35c",
+      "bytes": 5807
+    },
+    "drive-pose.mjs": {
+      "hash": "c3d8fa1a8c2e9ad8",
+      "bytes": 28011
+    },
+    "drive-scene.mjs": {
+      "hash": "3d97c6bc0bc85e31",
+      "bytes": 244055
+    },
+    "drive-worker.mjs": {
+      "hash": "65b7923df359aed6",
+      "bytes": 4758
+    },
+    "drivetrain-xray.mjs": {
+      "hash": "85dcd788647d1c3c",
+      "bytes": 7065
+    },
+    "dynamic-world.mjs": {
+      "hash": "c4c02e9815375657",
+      "bytes": 11518
+    },
+    "engine/audio-acoustics.mjs": {
+      "hash": "227c9a7ac450c1be",
+      "bytes": 10902
+    },
+    "engine/audio-controls.mjs": {
+      "hash": "9d7c60ee3e885075",
+      "bytes": 15125
+    },
+    "engine/audio-dsp.mjs": {
+      "hash": "9b4f4b8fe2d0ea86",
+      "bytes": 48037
+    },
+    "engine/audio-events.mjs": {
+      "hash": "fc98fd7ca314b704",
+      "bytes": 32063
+    },
+    "engine/audio-samples.mjs": {
+      "hash": "9a72bda4af6b473b",
+      "bytes": 12195
+    },
+    "engine/bitmap-worker.mjs": {
+      "hash": "4205597aaa0f8a1a",
+      "bytes": 760
+    },
+    "engine/canopy-visibility.mjs": {
+      "hash": "6613a37e331e5afb",
+      "bytes": 3448
+    },
+    "engine/cloud-formation.mjs": {
+      "hash": "a236ef5f7320a65b",
+      "bytes": 5189
+    },
+    "engine/direct-light.mjs": {
+      "hash": "3e89f9989adc1da6",
+      "bytes": 10610
+    },
+    "engine/dual-cascade-shadow.mjs": {
+      "hash": "5ad9d264d4671176",
+      "bytes": 18731
+    },
+    "engine/foliage-engine.mjs": {
+      "hash": "06c97948bc307ecf",
+      "bytes": 41287
+    },
+    "engine/foliage-interaction-gpu.mjs": {
+      "hash": "7ad156fba296747c",
+      "bytes": 24151
+    },
+    "engine/foliage-mips-worker.mjs": {
+      "hash": "e0b40fd316b512f6",
+      "bytes": 774
+    },
+    "engine/foliage-mips.mjs": {
+      "hash": "ca3bf919ac8367c9",
+      "bytes": 14143
+    },
+    "engine/foliage-vfx-gpu.mjs": {
+      "hash": "bc728eaf37302a30",
+      "bytes": 10992
+    },
+    "engine/forest-groves.mjs": {
+      "hash": "ebff634634fe36f4",
+      "bytes": 6231
+    },
+    "engine/frame-nodes.mjs": {
+      "hash": "8900eb7cd7ed4248",
+      "bytes": 1966
+    },
+    "engine/garage-hdri.mjs": {
+      "hash": "dee1d731ea99eecd",
+      "bytes": 2224
+    },
+    "engine/garage-work.mjs": {
+      "hash": "e1e3a1ae1c315cc9",
+      "bytes": 1558
+    },
+    "engine/grass-field-gpu.mjs": {
+      "hash": "8beb89f7c26adbd0",
+      "bytes": 41406
+    },
+    "engine/grass-shells-gpu.mjs": {
+      "hash": "8351324424c443ce",
+      "bytes": 16584
+    },
+    "engine/ground-bounce.mjs": {
+      "hash": "7a887f12ea12ef70",
+      "bytes": 6867
+    },
+    "engine/ground-detail-tsl.mjs": {
+      "hash": "c7f1d90726052df9",
+      "bytes": 15997
+    },
+    "engine/ground-ecology-mask.mjs": {
+      "hash": "010fbe09d1a8b6be",
+      "bytes": 14781
+    },
+    "engine/ground-scatter-gpu.mjs": {
+      "hash": "77ae675ec0e141cc",
+      "bytes": 25596
+    },
+    "engine/hero-trees-gpu.mjs": {
+      "hash": "f149578a8a91e5bb",
+      "bytes": 59380
+    },
+    "engine/launch-pipelines.mjs": {
+      "hash": "604dbda7575d744a",
+      "bytes": 11819
+    },
+    "engine/lidar-dem.mjs": {
+      "hash": "e19db26eac877c42",
+      "bytes": 1908
+    },
+    "engine/living-insects.mjs": {
+      "hash": "d50e228dc3709437",
+      "bytes": 26049
+    },
+    "engine/living-sky.mjs": {
+      "hash": "474183bad5c7c1ff",
+      "bytes": 39303
+    },
+    "engine/map-registry.mjs": {
+      "hash": "4653e69f691c93a8",
+      "bytes": 1903
+    },
+    "engine/meadow.mjs": {
+      "hash": "9281ff766133e84f",
+      "bytes": 1907
+    },
+    "engine/pixel-bake-worker.mjs": {
+      "hash": "49d3b412dcc7d47f",
+      "bytes": 246
+    },
+    "engine/pixel-bake.mjs": {
+      "hash": "e76bccb9821626bf",
+      "bytes": 917
+    },
+    "engine/pond-wake.mjs": {
+      "hash": "badf6e57e0adc990",
+      "bytes": 3138
+    },
+    "engine/post-pipeline.mjs": {
+      "hash": "390aff1787ebe886",
+      "bytes": 74593
+    },
+    "engine/procedural-noise3d.mjs": {
+      "hash": "a3426994ca78ce54",
+      "bytes": 15988
+    },
+    "engine/race-profiler.mjs": {
+      "hash": "1595b58d903243ec",
+      "bytes": 6757
+    },
+    "engine/ridge-light.mjs": {
+      "hash": "3fbec6edeeed1d03",
+      "bytes": 3556
+    },
+    "engine/ring-grid-tsl.mjs": {
+      "hash": "baa46cde4fa952fd",
+      "bytes": 5296
+    },
+    "engine/shrub-builder.mjs": {
+      "hash": "d131e68fd24bdb68",
+      "bytes": 27068
+    },
+    "engine/static-batcher.mjs": {
+      "hash": "130f0f3ff363565b",
+      "bytes": 11195
+    },
+    "engine/static-map.mjs": {
+      "hash": "9ee895a8d4940e63",
+      "bytes": 721
+    },
+    "engine/track-light.mjs": {
+      "hash": "e24f5544d26966a2",
+      "bytes": 2976
+    },
+    "engine/track-wear.mjs": {
+      "hash": "f86fc59b542f603e",
+      "bytes": 4062
+    },
+    "engine/tree-geometry-prep.mjs": {
+      "hash": "4f49b808a5d96c09",
+      "bytes": 9032
+    },
+    "engine/tree-lod.mjs": {
+      "hash": "5affc8cc65da1708",
+      "bytes": 9066
+    },
+    "engine/tree-wind.mjs": {
+      "hash": "29c4f56b9d73c3cd",
+      "bytes": 1855
+    },
+    "engine/tsl-common.mjs": {
+      "hash": "2f0be7a79e90ca3e",
+      "bytes": 21241
+    },
+    "engine/uniform-uploads.mjs": {
+      "hash": "c0950b31371f1b60",
+      "bytes": 1441
+    },
+    "engine/volumetric-dust-gpu.mjs": {
+      "hash": "a3af4785c13cae1d",
+      "bytes": 44887
+    },
+    "engine/wake-dust-gpu.mjs": {
+      "hash": "b0f1d9e130e54f81",
+      "bytes": 26090
+    },
+    "engine/water-engine.mjs": {
+      "hash": "79ebb19b5883c8e5",
+      "bytes": 21273
+    },
+    "engine/webgpu-submit-batcher.mjs": {
+      "hash": "afead9ec5d645560",
+      "bytes": 2688
+    },
+    "engine/wildflowers.mjs": {
+      "hash": "20846ed6ca73a802",
+      "bytes": 2723
+    },
+    "exhaust.mjs": {
+      "hash": "061099e2718e6337",
+      "bytes": 8841
+    },
+    "fluid-fx.mjs": {
+      "hash": "f1ff5d1e9f86bffb",
+      "bytes": 17407
+    },
+    "frame-capture.mjs": {
+      "hash": "aa01fa7620732f54",
+      "bytes": 1520
+    },
+    "garage-props.mjs": {
+      "hash": "5266c03e6a8f7a2d",
+      "bytes": 12652
+    },
+    "garage-showroom-3d.mjs": {
+      "hash": "987055f6932d13a6",
+      "bytes": 82100
+    },
+    "glass-fracture.mjs": {
+      "hash": "049452ad4b83fc7f",
+      "bytes": 20631
+    },
+    "graphics-settings.mjs": {
+      "hash": "8172d5a153b34569",
+      "bytes": 7371
+    },
+    "instant-replay.mjs": {
+      "hash": "598843c0f0295eba",
+      "bytes": 10188
+    },
+    "lamp-rig.mjs": {
+      "hash": "cdb332983e76d132",
+      "bytes": 29679
+    },
+    "lap-display.mjs": {
+      "hash": "d52bf6c24a7a7d53",
+      "bytes": 1541
+    },
+    "lidar-placerville-data.mjs": {
+      "hash": "6eee817d448af89f",
+      "bytes": 44463
+    },
+    "lighting-system.mjs": {
+      "hash": "861366156e48d72a",
+      "bytes": 107485
+    },
+    "mirrors.mjs": {
+      "hash": "9e09f10c9d9b98cc",
+      "bytes": 10051
+    },
+    "octahedral-trees.mjs": {
+      "hash": "9341c9d461f6e703",
+      "bytes": 79745
+    },
+    "offroad-armor.mjs": {
+      "hash": "b518a57eac8b47ec",
+      "bytes": 45039
+    },
+    "pause-menu.mjs": {
+      "hash": "496b3be2707b3b2c",
+      "bytes": 14910
+    },
+    "perf-probe.mjs": {
+      "hash": "7cfa473b1790dd3b",
+      "bytes": 5204
+    },
+    "persistent-debris.mjs": {
+      "hash": "989d303c258266a7",
+      "bytes": 7172
+    },
+    "racing-line.mjs": {
+      "hash": "0f2996fb0c178ac8",
+      "bytes": 22073
+    },
+    "report-client.mjs": {
+      "hash": "90c0376db9b3f92c",
+      "bytes": 15809
+    },
+    "shower-field.mjs": {
+      "hash": "5cc74fc9ffa32c5d",
+      "bytes": 764
+    },
+    "soft-terrain-gpu.mjs": {
+      "hash": "15409618ba0bab17",
+      "bytes": 141298
+    },
+    "surface-particles-gpu.mjs": {
+      "hash": "1b14d688dca01417",
+      "bytes": 103271
+    },
+    "suspension-rig.mjs": {
+      "hash": "c6606964cc9b4577",
+      "bytes": 32548
+    },
+    "target-car-view.mjs": {
+      "hash": "bdb15e08b13d06a5",
+      "bytes": 6600
+    },
+    "telemetry-hud.mjs": {
+      "hash": "12a46ce7dbdc6ebd",
+      "bytes": 36100
+    },
+    "terrain-height.mjs": {
+      "hash": "cc498c8154b6c71e",
+      "bytes": 21915
+    },
+    "trailer-director.mjs": {
+      "hash": "23fd0f6ff74a4851",
+      "bytes": 29226
+    },
+    "tsl-deform.mjs": {
+      "hash": "7ab2dbed234d8ed4",
+      "bytes": 60263
+    },
+    "tyre-fx.mjs": {
+      "hash": "f8dabf8e5e3d9a63",
+      "bytes": 23703
+    },
+    "vehicle-materials.mjs": {
+      "hash": "a6f8d8d997731708",
+      "bytes": 25090
+    },
+    "vehicle-spec.mjs": {
+      "hash": "3bf81b85f071a67f",
+      "bytes": 10247
+    },
+    "vehicles/cabin-light.mjs": {
+      "hash": "f929b8dc9b88d4cc",
+      "bytes": 8050
+    },
+    "vehicles/coachwork.mjs": {
+      "hash": "f19a5e6f0fe9874e",
+      "bytes": 9243
+    },
+    "vehicles/glazing.mjs": {
+      "hash": "a3852edcdbf3b194",
+      "bytes": 5535
+    },
+    "vehicles/instruments.mjs": {
+      "hash": "524df9cc1326ac89",
+      "bytes": 12896
+    },
+    "vehicles/race-equipment.mjs": {
+      "hash": "8e1a884c758c1d24",
+      "bytes": 54484
+    },
+    "vehicles/registry.mjs": {
+      "hash": "d050cb568fde05d1",
+      "bytes": 22670
+    },
+    "vehicles/rival-contact.mjs": {
+      "hash": "3f05c7badef07dd9",
+      "bytes": 1245
+    },
+    "vehicles/running-gear.mjs": {
+      "hash": "51cf052e2d336611",
+      "bytes": 1894
+    },
+    "vehicles/sculta-vehicle-rig.mjs": {
+      "hash": "e8ab803f10eed5c0",
+      "bytes": 47747
+    },
+    "vehicles/vehicle-hardware.mjs": {
+      "hash": "7364e396a711de30",
+      "bytes": 4258
+    },
+    "weather-system.mjs": {
+      "hash": "8f99be90af7bb349",
+      "bytes": 33894
+    },
+    "window-rain-gpu.mjs": {
+      "hash": "75d441a74ec4cfb2",
+      "bytes": 64222
+    }
+  }
+}

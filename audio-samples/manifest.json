@@ -1,0 +1,1347 @@
+{
+  "license": "CC0-1.0",
+  "clipCount": 134,
+  "totalBytes": 2472230,
+  "clips": [
+    {
+      "id": "crash_metal_light_1",
+      "category": "impact",
+      "file": "crash_metal_light_1.mp3",
+      "loop": false,
+      "duration_s": 0.2117,
+      "bytes": 2702,
+      "raw_rms_db": -12.86,
+      "raw_peak_db": -2.38
+    },
+    {
+      "id": "crash_metal_light_2",
+      "category": "impact",
+      "file": "crash_metal_light_2.mp3",
+      "loop": false,
+      "duration_s": 0.22,
+      "bytes": 3016,
+      "raw_rms_db": -10.35,
+      "raw_peak_db": -2.43
+    },
+    {
+      "id": "crash_metal_med_1",
+      "category": "impact",
+      "file": "crash_metal_med_1.mp3",
+      "loop": false,
+      "duration_s": 0.5893,
+      "bytes": 4676,
+      "raw_rms_db": -16.02,
+      "raw_peak_db": -2.4
+    },
+    {
+      "id": "crash_metal_med_2",
+      "category": "impact",
+      "file": "crash_metal_med_2.mp3",
+      "loop": false,
+      "duration_s": 0.6019,
+      "bytes": 5197,
+      "raw_rms_db": -12.65,
+      "raw_peak_db": -2.43
+    },
+    {
+      "id": "crash_metal_heavy_1",
+      "category": "impact",
+      "file": "crash_metal_heavy_1.mp3",
+      "loop": false,
+      "duration_s": 0.5893,
+      "bytes": 5801,
+      "raw_rms_db": -16.17,
+      "raw_peak_db": -2.34
+    },
+    {
+      "id": "crash_metal_heavy_2",
+      "category": "impact",
+      "file": "crash_metal_heavy_2.mp3",
+      "loop": false,
+      "duration_s": 0.6019,
+      "bytes": 6063,
+      "raw_rms_db": -13.65,
+      "raw_peak_db": -2.31
+    },
+    {
+      "id": "crash_metal_heavy_3",
+      "category": "impact",
+      "file": "crash_metal_heavy_3.mp3",
+      "loop": false,
+      "duration_s": 0.5377,
+      "bytes": 5987,
+      "raw_rms_db": -14.14,
+      "raw_peak_db": -2.4
+    },
+    {
+      "id": "crash_concrete_1",
+      "category": "impact",
+      "file": "crash_concrete_1.mp3",
+      "loop": false,
+      "duration_s": 0.5893,
+      "bytes": 6090,
+      "raw_rms_db": -15.76,
+      "raw_peak_db": -2.43
+    },
+    {
+      "id": "crash_concrete_2",
+      "category": "impact",
+      "file": "crash_concrete_2.mp3",
+      "loop": false,
+      "duration_s": 0.6019,
+      "bytes": 6194,
+      "raw_rms_db": -11.89,
+      "raw_peak_db": -2.38
+    },
+    {
+      "id": "crash_tyre_1",
+      "category": "impact",
+      "file": "crash_tyre_1.mp3",
+      "loop": false,
+      "duration_s": 0.5893,
+      "bytes": 4337,
+      "raw_rms_db": -14.74,
+      "raw_peak_db": -2.42
+    },
+    {
+      "id": "crash_tyre_2",
+      "category": "impact",
+      "file": "crash_tyre_2.mp3",
+      "loop": false,
+      "duration_s": 0.6019,
+      "bytes": 4883,
+      "raw_rms_db": -12.23,
+      "raw_peak_db": -2.41
+    },
+    {
+      "id": "crash_steel_struct_1",
+      "category": "impact",
+      "file": "crash_steel_struct_1.mp3",
+      "loop": false,
+      "duration_s": 0.5893,
+      "bytes": 5041,
+      "raw_rms_db": -16.23,
+      "raw_peak_db": -2.35
+    },
+    {
+      "id": "crash_steel_struct_2",
+      "category": "impact",
+      "file": "crash_steel_struct_2.mp3",
+      "loop": false,
+      "duration_s": 0.6019,
+      "bytes": 5354,
+      "raw_rms_db": -13.18,
+      "raw_peak_db": -2.39
+    },
+    {
+      "id": "crash_post_wood_1",
+      "category": "impact",
+      "file": "crash_post_wood_1.mp3",
+      "loop": false,
+      "duration_s": 0.5726,
+      "bytes": 4990,
+      "raw_rms_db": -13.21,
+      "raw_peak_db": -1.94
+    },
+    {
+      "id": "crash_post_wood_2",
+      "category": "impact",
+      "file": "crash_post_wood_2.mp3",
+      "loop": false,
+      "duration_s": 0.7101,
+      "bytes": 6764,
+      "raw_rms_db": -16.99,
+      "raw_peak_db": -1.87
+    },
+    {
+      "id": "crash_skidplate_1",
+      "category": "impact",
+      "file": "crash_skidplate_1.mp3",
+      "loop": false,
+      "duration_s": 0.5893,
+      "bytes": 6534,
+      "raw_rms_db": -14.72,
+      "raw_peak_db": -2.43
+    },
+    {
+      "id": "crash_skidplate_2",
+      "category": "impact",
+      "file": "crash_skidplate_2.mp3",
+      "loop": false,
+      "duration_s": 0.6019,
+      "bytes": 6429,
+      "raw_rms_db": -11.75,
+      "raw_peak_db": -2.4
+    },
+    {
+      "id": "crash_hay_1",
+      "category": "impact",
+      "file": "crash_hay_1.mp3",
+      "loop": false,
+      "duration_s": 0.8502,
+      "bytes": 12665,
+      "raw_rms_db": -16.39,
+      "raw_peak_db": -2.3
+    },
+    {
+      "id": "debris_metal_tail_1",
+      "category": "debris",
+      "file": "debris_metal_tail_1.mp3",
+      "loop": false,
+      "duration_s": 0.5011,
+      "bytes": 6955,
+      "raw_rms_db": -12.93,
+      "raw_peak_db": -2.33
+    },
+    {
+      "id": "debris_metal_tail_2",
+      "category": "debris",
+      "file": "debris_metal_tail_2.mp3",
+      "loop": false,
+      "duration_s": 0.5011,
+      "bytes": 7162,
+      "raw_rms_db": -13.14,
+      "raw_peak_db": -2.33
+    },
+    {
+      "id": "glass_crack_1",
+      "category": "glass",
+      "file": "glass_crack_1.mp3",
+      "loop": false,
+      "duration_s": 0.196,
+      "bytes": 2781,
+      "raw_rms_db": -17.07,
+      "raw_peak_db": -2.44
+    },
+    {
+      "id": "glass_shatter_1",
+      "category": "glass",
+      "file": "glass_shatter_1.mp3",
+      "loop": false,
+      "duration_s": 1.6856,
+      "bytes": 19995,
+      "raw_rms_db": -17.47,
+      "raw_peak_db": -2.12
+    },
+    {
+      "id": "glass_shatter_2",
+      "category": "glass",
+      "file": "glass_shatter_2.mp3",
+      "loop": false,
+      "duration_s": 1.14,
+      "bytes": 13839,
+      "raw_rms_db": -17.44,
+      "raw_peak_db": -1.74
+    },
+    {
+      "id": "scrape_metal_loop",
+      "category": "scrape",
+      "file": "scrape_metal_loop.mp3",
+      "loop": true,
+      "duration_s": 2.5596,
+      "bytes": 20964,
+      "raw_rms_db": -17.39,
+      "raw_peak_db": -4.12
+    },
+    {
+      "id": "scrape_tyre_loop",
+      "category": "scrape",
+      "file": "scrape_tyre_loop.mp3",
+      "loop": true,
+      "duration_s": 2.3816,
+      "bytes": 22207,
+      "raw_rms_db": -18.04,
+      "raw_peak_db": -5.79
+    },
+    {
+      "id": "sparks_crackle_loop",
+      "category": "scrape",
+      "file": "sparks_crackle_loop.mp3",
+      "loop": true,
+      "duration_s": 3.3333,
+      "bytes": 51693,
+      "raw_rms_db": -37.35,
+      "raw_peak_db": -2.01
+    },
+    {
+      "id": "thunder_close_1",
+      "category": "weather",
+      "file": "thunder_close_1.mp3",
+      "loop": false,
+      "duration_s": 4.6358,
+      "bytes": 28620,
+      "raw_rms_db": -14.4,
+      "raw_peak_db": -1.94
+    },
+    {
+      "id": "thunder_close_2",
+      "category": "weather",
+      "file": "thunder_close_2.mp3",
+      "loop": false,
+      "duration_s": 4.6954,
+      "bytes": 33955,
+      "raw_rms_db": -12.16,
+      "raw_peak_db": -1.91
+    },
+    {
+      "id": "thunder_close_3",
+      "category": "weather",
+      "file": "thunder_close_3.mp3",
+      "loop": false,
+      "duration_s": 4.6116,
+      "bytes": 33098,
+      "raw_rms_db": -13.55,
+      "raw_peak_db": -1.97
+    },
+    {
+      "id": "thunder_distant_1",
+      "category": "weather",
+      "file": "thunder_distant_1.mp3",
+      "loop": false,
+      "duration_s": 4.0066,
+      "bytes": 22094,
+      "raw_rms_db": -15.81,
+      "raw_peak_db": -1.94
+    },
+    {
+      "id": "thunder_distant_2",
+      "category": "weather",
+      "file": "thunder_distant_2.mp3",
+      "loop": false,
+      "duration_s": 6.0,
+      "bytes": 37799,
+      "raw_rms_db": -13.4,
+      "raw_peak_db": -1.95
+    },
+    {
+      "id": "thunder_distant_3",
+      "category": "weather",
+      "file": "thunder_distant_3.mp3",
+      "loop": false,
+      "duration_s": 6.0,
+      "bytes": 30310,
+      "raw_rms_db": -14.49,
+      "raw_peak_db": -1.96
+    },
+    {
+      "id": "rain_storm_ext_loop",
+      "category": "weather",
+      "file": "rain_storm_ext_loop.mp3",
+      "loop": true,
+      "duration_s": 5.0,
+      "bytes": 93357,
+      "raw_rms_db": -30.72,
+      "raw_peak_db": -2.04
+    },
+    {
+      "id": "rain_cabin_roof_loop",
+      "category": "weather",
+      "file": "rain_cabin_roof_loop.mp3",
+      "loop": true,
+      "duration_s": 5.0,
+      "bytes": 50377,
+      "raw_rms_db": -17.38,
+      "raw_peak_db": -4.08
+    },
+    {
+      "id": "wind_storm_pine_loop",
+      "category": "weather",
+      "file": "wind_storm_pine_loop.mp3",
+      "loop": true,
+      "duration_s": 5.0,
+      "bytes": 42749,
+      "raw_rms_db": -17.25,
+      "raw_peak_db": -5.97
+    },
+    {
+      "id": "bumper_drag_loop",
+      "category": "parts",
+      "file": "bumper_drag_loop.mp3",
+      "loop": true,
+      "duration_s": 2.2941,
+      "bytes": 17310,
+      "raw_rms_db": -17.39,
+      "raw_peak_db": -8.95
+    },
+    {
+      "id": "flat_tyre_rim_loop",
+      "category": "mech",
+      "file": "flat_tyre_rim_loop.mp3",
+      "loop": true,
+      "duration_s": 3.625,
+      "bytes": 46831,
+      "raw_rms_db": -29.93,
+      "raw_peak_db": -2.03
+    },
+    {
+      "id": "radiator_steam_loop",
+      "category": "mech",
+      "file": "radiator_steam_loop.mp3",
+      "loop": true,
+      "duration_s": 3.0,
+      "bytes": 27471,
+      "raw_rms_db": -16.95,
+      "raw_peak_db": -5.37
+    },
+    {
+      "id": "cessna_prop_loop",
+      "category": "world",
+      "file": "cessna_prop_loop.mp3",
+      "loop": true,
+      "duration_s": 3.4,
+      "bytes": 39299,
+      "raw_rms_db": -17.39,
+      "raw_peak_db": -2.26
+    },
+    {
+      "id": "valley_birds_loop",
+      "category": "world",
+      "file": "valley_birds_loop.mp3",
+      "loop": true,
+      "duration_s": 6.7,
+      "bytes": 64400,
+      "raw_rms_db": -20.03,
+      "raw_peak_db": -1.84
+    },
+    {
+      "id": "water_spray_loop",
+      "category": "surface",
+      "file": "water_spray_loop.mp3",
+      "loop": true,
+      "duration_s": 2.5424,
+      "bytes": 48328,
+      "raw_rms_db": -31.01,
+      "raw_peak_db": -2.32
+    },
+    {
+      "id": "env_night_crickets_loop",
+      "category": "world",
+      "file": "env_night_crickets_loop.mp3",
+      "loop": true,
+      "duration_s": 5.0,
+      "bytes": 58197,
+      "raw_rms_db": -17.4,
+      "raw_peak_db": -4.65
+    },
+    {
+      "id": "env_valley_wind_calm_loop",
+      "category": "world",
+      "file": "env_valley_wind_calm_loop.mp3",
+      "loop": true,
+      "duration_s": 6.0,
+      "bytes": 51924,
+      "raw_rms_db": -17.38,
+      "raw_peak_db": -6.29
+    },
+    {
+      "id": "env_arena_crowd_loop",
+      "category": "world",
+      "file": "env_arena_crowd_loop.mp3",
+      "loop": true,
+      "duration_s": 5.4348,
+      "bytes": 48078,
+      "raw_rms_db": -17.39,
+      "raw_peak_db": -7.72
+    },
+    {
+      "id": "tyre_roll_dirt_loop",
+      "category": "surface",
+      "file": "tyre_roll_dirt_loop.mp3",
+      "loop": true,
+      "duration_s": 3.9535,
+      "bytes": 44427,
+      "raw_rms_db": -25.68,
+      "raw_peak_db": -1.06
+    },
+    {
+      "id": "tyre_roll_tarmac_loop",
+      "category": "surface",
+      "file": "tyre_roll_tarmac_loop.mp3",
+      "loop": true,
+      "duration_s": 3.8,
+      "bytes": 35406,
+      "raw_rms_db": -17.37,
+      "raw_peak_db": -5.35
+    },
+    {
+      "id": "tyre_skid_gravel_loop",
+      "category": "surface",
+      "file": "tyre_skid_gravel_loop.mp3",
+      "loop": true,
+      "duration_s": 2.5455,
+      "bytes": 33806,
+      "raw_rms_db": -27.09,
+      "raw_peak_db": -1.23
+    },
+    {
+      "id": "tyre_skid_tarmac_loop",
+      "category": "surface",
+      "file": "tyre_skid_tarmac_loop.mp3",
+      "loop": true,
+      "duration_s": 1.732,
+      "bytes": 15399,
+      "raw_rms_db": -17.35,
+      "raw_peak_db": -7.57
+    },
+    {
+      "id": "brake_pad_grind_loop",
+      "category": "mech",
+      "file": "brake_pad_grind_loop.mp3",
+      "loop": true,
+      "duration_s": 1.4674,
+      "bytes": 12692,
+      "raw_rms_db": -17.4,
+      "raw_peak_db": -9.03
+    },
+    {
+      "id": "brake_squeal_loop",
+      "category": "mech",
+      "file": "brake_squeal_loop.mp3",
+      "loop": true,
+      "duration_s": 2.1667,
+      "bytes": 21866,
+      "raw_rms_db": -17.39,
+      "raw_peak_db": -5.93
+    },
+    {
+      "id": "cabin_chassis_rumble_loop",
+      "category": "engine",
+      "file": "cabin_chassis_rumble_loop.mp3",
+      "loop": true,
+      "duration_s": 4.5464,
+      "bytes": 41193,
+      "raw_rms_db": -15.91,
+      "raw_peak_db": -6.39
+    },
+    {
+      "id": "aero_wind_rush_loop",
+      "category": "weather",
+      "file": "aero_wind_rush_loop.mp3",
+      "loop": true,
+      "duration_s": 4.0,
+      "bytes": 27765,
+      "raw_rms_db": -17.4,
+      "raw_peak_db": -7.54
+    },
+    {
+      "id": "horn_loop",
+      "category": "mech",
+      "file": "horn_loop.mp3",
+      "loop": true,
+      "duration_s": 1.1,
+      "bytes": 9592,
+      "raw_rms_db": -17.39,
+      "raw_peak_db": -9.74
+    },
+    {
+      "id": "water_splash_1",
+      "category": "weather",
+      "file": "water_splash_1.mp3",
+      "loop": false,
+      "duration_s": 1.8263,
+      "bytes": 18411,
+      "raw_rms_db": -22.31,
+      "raw_peak_db": -1.91
+    },
+    {
+      "id": "water_splash_2",
+      "category": "weather",
+      "file": "water_splash_2.mp3",
+      "loop": false,
+      "duration_s": 1.9785,
+      "bytes": 19084,
+      "raw_rms_db": -30.23,
+      "raw_peak_db": -1.68
+    },
+    {
+      "id": "eng_asti_idle",
+      "category": "engine",
+      "file": "eng_asti_idle.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 22929,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -8.42
+    },
+    {
+      "id": "eng_asti_mid",
+      "category": "engine",
+      "file": "eng_asti_mid.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 21179,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -8.6
+    },
+    {
+      "id": "eng_asti_rev",
+      "category": "engine",
+      "file": "eng_asti_rev.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 23567,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -4.3
+    },
+    {
+      "id": "eng_asti_decel",
+      "category": "engine",
+      "file": "eng_asti_decel.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 20915,
+      "raw_rms_db": -15.91,
+      "raw_peak_db": -4.89
+    },
+    {
+      "id": "eng_ironclad_idle",
+      "category": "engine",
+      "file": "eng_ironclad_idle.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 23121,
+      "raw_rms_db": -15.91,
+      "raw_peak_db": -5.96
+    },
+    {
+      "id": "eng_ironclad_mid",
+      "category": "engine",
+      "file": "eng_ironclad_mid.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 23760,
+      "raw_rms_db": -15.91,
+      "raw_peak_db": -6.16
+    },
+    {
+      "id": "eng_ironclad_rev",
+      "category": "engine",
+      "file": "eng_ironclad_rev.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 23624,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -5.7
+    },
+    {
+      "id": "eng_ironclad_decel",
+      "category": "engine",
+      "file": "eng_ironclad_decel.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 20810,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -5.23
+    },
+    {
+      "id": "eng_sierra_idle",
+      "category": "engine",
+      "file": "eng_sierra_idle.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 22709,
+      "raw_rms_db": -15.9,
+      "raw_peak_db": -7.25
+    },
+    {
+      "id": "eng_sierra_mid",
+      "category": "engine",
+      "file": "eng_sierra_mid.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 22763,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -6.45
+    },
+    {
+      "id": "eng_sierra_rev",
+      "category": "engine",
+      "file": "eng_sierra_rev.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 22398,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -5.67
+    },
+    {
+      "id": "eng_sierra_decel",
+      "category": "engine",
+      "file": "eng_sierra_decel.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 23284,
+      "raw_rms_db": -15.91,
+      "raw_peak_db": -8.61
+    },
+    {
+      "id": "eng_viper_idle",
+      "category": "engine",
+      "file": "eng_viper_idle.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 23295,
+      "raw_rms_db": -15.85,
+      "raw_peak_db": -2.56
+    },
+    {
+      "id": "eng_viper_mid",
+      "category": "engine",
+      "file": "eng_viper_mid.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 23812,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -5.8
+    },
+    {
+      "id": "eng_viper_rev",
+      "category": "engine",
+      "file": "eng_viper_rev.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 25167,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -3.04
+    },
+    {
+      "id": "eng_viper_decel",
+      "category": "engine",
+      "file": "eng_viper_decel.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 25324,
+      "raw_rms_db": -15.9,
+      "raw_peak_db": -4.24
+    },
+    {
+      "id": "eng_bison_idle",
+      "category": "engine",
+      "file": "eng_bison_idle.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 21862,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -4.15
+    },
+    {
+      "id": "eng_bison_mid",
+      "category": "engine",
+      "file": "eng_bison_mid.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 22821,
+      "raw_rms_db": -15.91,
+      "raw_peak_db": -8.96
+    },
+    {
+      "id": "eng_bison_rev",
+      "category": "engine",
+      "file": "eng_bison_rev.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 22187,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -5.02
+    },
+    {
+      "id": "eng_bison_decel",
+      "category": "engine",
+      "file": "eng_bison_decel.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 20094,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -5.22
+    },
+    {
+      "id": "eng_valkyrie_idle",
+      "category": "engine",
+      "file": "eng_valkyrie_idle.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 24590,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -6.07
+    },
+    {
+      "id": "eng_valkyrie_mid",
+      "category": "engine",
+      "file": "eng_valkyrie_mid.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 21367,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -8.39
+    },
+    {
+      "id": "eng_valkyrie_rev",
+      "category": "engine",
+      "file": "eng_valkyrie_rev.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 23079,
+      "raw_rms_db": -15.91,
+      "raw_peak_db": -3.37
+    },
+    {
+      "id": "eng_valkyrie_decel",
+      "category": "engine",
+      "file": "eng_valkyrie_decel.mp3",
+      "loop": true,
+      "duration_s": 2.2,
+      "bytes": 23860,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -6.32
+    },
+    {
+      "id": "turbo_flutter_1",
+      "category": "mech",
+      "file": "turbo_flutter_1.mp3",
+      "loop": false,
+      "duration_s": 0.64,
+      "bytes": 8396,
+      "raw_rms_db": -18.23,
+      "raw_peak_db": -1.94
+    },
+    {
+      "id": "turbo_flutter_2",
+      "category": "mech",
+      "file": "turbo_flutter_2.mp3",
+      "loop": false,
+      "duration_s": 0.43,
+      "bytes": 5804,
+      "raw_rms_db": -19.17,
+      "raw_peak_db": -1.94
+    },
+    {
+      "id": "backfire_pop_1",
+      "category": "mech",
+      "file": "backfire_pop_1.mp3",
+      "loop": false,
+      "duration_s": 0.31,
+      "bytes": 4364,
+      "raw_rms_db": -15.39,
+      "raw_peak_db": -4.02
+    },
+    {
+      "id": "backfire_pop_2",
+      "category": "mech",
+      "file": "backfire_pop_2.mp3",
+      "loop": false,
+      "duration_s": 0.34537,
+      "bytes": 4940,
+      "raw_rms_db": -15.39,
+      "raw_peak_db": -3.89
+    },
+    {
+      "id": "starter_crank_1",
+      "category": "garage",
+      "file": "starter_crank_1.mp3",
+      "loop": false,
+      "duration_s": 0.8459,
+      "bytes": 8299,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -5.95
+    },
+    {
+      "id": "gear_shift_clunk_1",
+      "category": "mech",
+      "file": "gear_shift_clunk_1.mp3",
+      "loop": false,
+      "duration_s": 0.10698,
+      "bytes": 2060,
+      "raw_rms_db": -20.2,
+      "raw_peak_db": -1.94
+    },
+    {
+      "id": "part_snap_metal_1",
+      "category": "parts",
+      "file": "part_snap_metal_1.mp3",
+      "loop": false,
+      "duration_s": 0.4355,
+      "bytes": 4185,
+      "raw_rms_db": -17.37,
+      "raw_peak_db": -2.42
+    },
+    {
+      "id": "part_snap_metal_2",
+      "category": "parts",
+      "file": "part_snap_metal_2.mp3",
+      "loop": false,
+      "duration_s": 0.436,
+      "bytes": 4133,
+      "raw_rms_db": -16.71,
+      "raw_peak_db": -2.37
+    },
+    {
+      "id": "part_plastic_snap_1",
+      "category": "parts",
+      "file": "part_plastic_snap_1.mp3",
+      "loop": false,
+      "duration_s": 0.2635,
+      "bytes": 3012,
+      "raw_rms_db": -21.38,
+      "raw_peak_db": -2.05
+    },
+    {
+      "id": "tyre_blowout_1",
+      "category": "mech",
+      "file": "tyre_blowout_1.mp3",
+      "loop": false,
+      "duration_s": 0.7131,
+      "bytes": 5903,
+      "raw_rms_db": -16.94,
+      "raw_peak_db": -1.83
+    },
+    {
+      "id": "tyre_blowout_2",
+      "category": "mech",
+      "file": "tyre_blowout_2.mp3",
+      "loop": false,
+      "duration_s": 0.7535,
+      "bytes": 6060,
+      "raw_rms_db": -16.48,
+      "raw_peak_db": -1.87
+    },
+    {
+      "id": "shaft_snap_1",
+      "category": "mech",
+      "file": "shaft_snap_1.mp3",
+      "loop": false,
+      "duration_s": 0.4546,
+      "bytes": 4653,
+      "raw_rms_db": -17.43,
+      "raw_peak_db": -1.5
+    },
+    {
+      "id": "engine_seize_1",
+      "category": "mech",
+      "file": "engine_seize_1.mp3",
+      "loop": false,
+      "duration_s": 1.4506,
+      "bytes": 12592,
+      "raw_rms_db": -13.72,
+      "raw_peak_db": -1.51
+    },
+    {
+      "id": "wiper_wet_1",
+      "category": "cockpit",
+      "file": "wiper_wet_1.mp3",
+      "loop": false,
+      "duration_s": 0.6593,
+      "bytes": 6054,
+      "raw_rms_db": -15.93,
+      "raw_peak_db": -1.83
+    },
+    {
+      "id": "wiper_dry_1",
+      "category": "cockpit",
+      "file": "wiper_dry_1.mp3",
+      "loop": false,
+      "duration_s": 0.5639,
+      "bytes": 5248,
+      "raw_rms_db": -15.63,
+      "raw_peak_db": -1.86
+    },
+    {
+      "id": "handbrake_pull_1",
+      "category": "cockpit",
+      "file": "handbrake_pull_1.mp3",
+      "loop": false,
+      "duration_s": 0.4806,
+      "bytes": 4992,
+      "raw_rms_db": -23.62,
+      "raw_peak_db": -1.99
+    },
+    {
+      "id": "switch_click_1",
+      "category": "garage",
+      "file": "switch_click_1.mp3",
+      "loop": false,
+      "duration_s": 0.179,
+      "bytes": 2466,
+      "raw_rms_db": -20.24,
+      "raw_peak_db": -1.77
+    },
+    {
+      "id": "rival_wreck_1",
+      "category": "impact",
+      "file": "rival_wreck_1.mp3",
+      "loop": false,
+      "duration_s": 1.5665,
+      "bytes": 16700,
+      "raw_rms_db": -18.5,
+      "raw_peak_db": -3.41
+    },
+    {
+      "id": "rival_wreck_2",
+      "category": "impact",
+      "file": "rival_wreck_2.mp3",
+      "loop": false,
+      "duration_s": 1.2873,
+      "bytes": 11762,
+      "raw_rms_db": -16.57,
+      "raw_peak_db": -1.85
+    },
+    {
+      "id": "gravel_ping_1",
+      "category": "surface",
+      "file": "gravel_ping_1.mp3",
+      "loop": false,
+      "duration_s": 0.1643,
+      "bytes": 2676,
+      "raw_rms_db": -21.37,
+      "raw_peak_db": -1.76
+    },
+    {
+      "id": "gravel_ping_2",
+      "category": "surface",
+      "file": "gravel_ping_2.mp3",
+      "loop": false,
+      "duration_s": 0.2335,
+      "bytes": 3564,
+      "raw_rms_db": -22.84,
+      "raw_peak_db": -1.8
+    },
+    {
+      "id": "gravel_ping_3",
+      "category": "surface",
+      "file": "gravel_ping_3.mp3",
+      "loop": false,
+      "duration_s": 0.2201,
+      "bytes": 3197,
+      "raw_rms_db": -21.75,
+      "raw_peak_db": -1.81
+    },
+    {
+      "id": "mud_squelch_1",
+      "category": "surface",
+      "file": "mud_squelch_1.mp3",
+      "loop": false,
+      "duration_s": 0.559,
+      "bytes": 8831,
+      "raw_rms_db": -23.67,
+      "raw_peak_db": -1.58
+    },
+    {
+      "id": "mud_squelch_2",
+      "category": "surface",
+      "file": "mud_squelch_2.mp3",
+      "loop": false,
+      "duration_s": 0.5235,
+      "bytes": 7005,
+      "raw_rms_db": -24.83,
+      "raw_peak_db": -2.01
+    },
+    {
+      "id": "damper_whoosh_1",
+      "category": "mech",
+      "file": "damper_whoosh_1.mp3",
+      "loop": false,
+      "duration_s": 0.4867,
+      "bytes": 4368,
+      "raw_rms_db": -14.22,
+      "raw_peak_db": -1.93
+    },
+    {
+      "id": "damper_whoosh_2",
+      "category": "mech",
+      "file": "damper_whoosh_2.mp3",
+      "loop": false,
+      "duration_s": 0.2722,
+      "bytes": 3222,
+      "raw_rms_db": -12.7,
+      "raw_peak_db": -1.91
+    },
+    {
+      "id": "chassis_creak_1",
+      "category": "mech",
+      "file": "chassis_creak_1.mp3",
+      "loop": false,
+      "duration_s": 0.9471,
+      "bytes": 7697,
+      "raw_rms_db": -17.84,
+      "raw_peak_db": -2.74
+    },
+    {
+      "id": "hot_exhaust_tick_1",
+      "category": "mech",
+      "file": "hot_exhaust_tick_1.mp3",
+      "loop": false,
+      "duration_s": 0.1265,
+      "bytes": 2260,
+      "raw_rms_db": -16.36,
+      "raw_peak_db": -2.13
+    },
+    {
+      "id": "hot_exhaust_tick_2",
+      "category": "mech",
+      "file": "hot_exhaust_tick_2.mp3",
+      "loop": false,
+      "duration_s": 0.1082,
+      "bytes": 1946,
+      "raw_rms_db": -13.75,
+      "raw_peak_db": -1.59
+    },
+    {
+      "id": "env_garage_ambience_loop",
+      "category": "garage",
+      "file": "env_garage_ambience_loop.mp3",
+      "loop": true,
+      "duration_s": 7.0,
+      "bytes": 60226,
+      "raw_rms_db": -17.37,
+      "raw_peak_db": -6.83
+    },
+    {
+      "id": "env_crowd_gasp_1",
+      "category": "world",
+      "file": "env_crowd_gasp_1.mp3",
+      "loop": false,
+      "duration_s": 1.7723,
+      "bytes": 26355,
+      "raw_rms_db": -15.41,
+      "raw_peak_db": -0.89
+    },
+    {
+      "id": "stinger_start_beep_1",
+      "category": "ui",
+      "file": "stinger_start_beep_1.mp3",
+      "loop": false,
+      "duration_s": 0.1632,
+      "bytes": 2466,
+      "raw_rms_db": -7.27,
+      "raw_peak_db": -1.17
+    },
+    {
+      "id": "stinger_start_go_1",
+      "category": "ui",
+      "file": "stinger_start_go_1.mp3",
+      "loop": false,
+      "duration_s": 0.6858,
+      "bytes": 7548,
+      "raw_rms_db": -13.05,
+      "raw_peak_db": -1.74
+    },
+    {
+      "id": "stinger_takedown_1",
+      "category": "ui",
+      "file": "stinger_takedown_1.mp3",
+      "loop": false,
+      "duration_s": 1.3154,
+      "bytes": 9958,
+      "raw_rms_db": -16.45,
+      "raw_peak_db": -1.44
+    },
+    {
+      "id": "garage_pin_1",
+      "category": "garage",
+      "file": "garage_pin_1.mp3",
+      "loop": false,
+      "duration_s": 0.2548,
+      "bytes": 2596,
+      "raw_rms_db": -25.61,
+      "raw_peak_db": -1.93
+    },
+    {
+      "id": "garage_pin_2",
+      "category": "garage",
+      "file": "garage_pin_2.mp3",
+      "loop": false,
+      "duration_s": 0.3187,
+      "bytes": 3091,
+      "raw_rms_db": -25.9,
+      "raw_peak_db": -2.42
+    },
+    {
+      "id": "garage_stamp_1",
+      "category": "garage",
+      "file": "garage_stamp_1.mp3",
+      "loop": false,
+      "duration_s": 0.4004,
+      "bytes": 3949,
+      "raw_rms_db": -14.77,
+      "raw_peak_db": -2.03
+    },
+    {
+      "id": "garage_stamp_2",
+      "category": "garage",
+      "file": "garage_stamp_2.mp3",
+      "loop": false,
+      "duration_s": 0.4209,
+      "bytes": 3844,
+      "raw_rms_db": -13.22,
+      "raw_peak_db": -1.79
+    },
+    {
+      "id": "garage_paper_1",
+      "category": "garage",
+      "file": "garage_paper_1.mp3",
+      "loop": false,
+      "duration_s": 0.5083,
+      "bytes": 5723,
+      "raw_rms_db": -17.15,
+      "raw_peak_db": -2.58
+    },
+    {
+      "id": "garage_paper_2",
+      "category": "garage",
+      "file": "garage_paper_2.mp3",
+      "loop": false,
+      "duration_s": 0.5717,
+      "bytes": 6428,
+      "raw_rms_db": -18.54,
+      "raw_peak_db": -1.9
+    },
+    {
+      "id": "garage_latch_1",
+      "category": "garage",
+      "file": "garage_latch_1.mp3",
+      "loop": false,
+      "duration_s": 0.5624,
+      "bytes": 5432,
+      "raw_rms_db": -14.63,
+      "raw_peak_db": -1.44
+    },
+    {
+      "id": "garage_rev_1",
+      "category": "garage",
+      "file": "garage_rev_1.mp3",
+      "loop": false,
+      "duration_s": 2.2737,
+      "bytes": 25866,
+      "raw_rms_db": -15.92,
+      "raw_peak_db": -5.91
+    },
+    {
+      "id": "garage_rev_2",
+      "category": "garage",
+      "file": "garage_rev_2.mp3",
+      "loop": false,
+      "duration_s": 2.2034,
+      "bytes": 23911,
+      "raw_rms_db": -15.91,
+      "raw_peak_db": -6.58
+    },
+    {
+      "id": "lap_bell_1",
+      "category": "ui",
+      "file": "lap_bell_1.mp3",
+      "loop": false,
+      "duration_s": 0.9937,
+      "bytes": 7849,
+      "raw_rms_db": -22.37,
+      "raw_peak_db": -2.52
+    },
+    {
+      "id": "brake_lockup_crunch_1",
+      "category": "mech",
+      "file": "brake_lockup_crunch_1.mp3",
+      "loop": false,
+      "duration_s": 0.57,
+      "bytes": 8152,
+      "raw_rms_db": -14.39,
+      "raw_peak_db": -1.65
+    },
+    {
+      "id": "brake_lockup_crunch_2",
+      "category": "mech",
+      "file": "brake_lockup_crunch_2.mp3",
+      "loop": false,
+      "duration_s": 0.59,
+      "bytes": 8359,
+      "raw_rms_db": -13.55,
+      "raw_peak_db": -1.69
+    },
+    {
+      "id": "tyre_skid_grass_loop",
+      "category": "surface",
+      "file": "tyre_skid_grass_loop.mp3",
+      "loop": true,
+      "duration_s": 2.0,
+      "bytes": 19158,
+      "raw_rms_db": -18.34,
+      "raw_peak_db": -2.16
+    },
+    {
+      "id": "tyre_skid_sand_loop",
+      "category": "surface",
+      "file": "tyre_skid_sand_loop.mp3",
+      "loop": true,
+      "duration_s": 1.8662,
+      "bytes": 19092,
+      "raw_rms_db": -17.31,
+      "raw_peak_db": -3.6
+    },
+    {
+      "id": "tyre_skid_mud_loop",
+      "category": "surface",
+      "file": "tyre_skid_mud_loop.mp3",
+      "loop": true,
+      "duration_s": 3.6264,
+      "bytes": 45105,
+      "raw_rms_db": -19.35,
+      "raw_peak_db": -5.44
+    },
+    {
+      "id": "tyre_skid_soil_loop",
+      "category": "surface",
+      "file": "tyre_skid_soil_loop.mp3",
+      "loop": true,
+      "duration_s": 3.4028,
+      "bytes": 35876,
+      "raw_rms_db": -17.98,
+      "raw_peak_db": -5.61
+    },
+    {
+      "id": "tyre_skid_snow_loop",
+      "category": "surface",
+      "file": "tyre_skid_snow_loop.mp3",
+      "loop": true,
+      "duration_s": 1.871,
+      "bytes": 18619,
+      "raw_rms_db": -17.92,
+      "raw_peak_db": -1.83
+    },
+    {
+      "id": "tyre_skid_water_loop",
+      "category": "surface",
+      "file": "tyre_skid_water_loop.mp3",
+      "loop": true,
+      "duration_s": 1.875,
+      "bytes": 27709,
+      "raw_rms_db": -18.72,
+      "raw_peak_db": -1.46
+    },
+    {
+      "id": "tyre_skid_wet_tarmac_loop",
+      "category": "surface",
+      "file": "tyre_skid_wet_tarmac_loop.mp3",
+      "loop": true,
+      "duration_s": 1.88,
+      "bytes": 28231,
+      "raw_rms_db": -17.39,
+      "raw_peak_db": -5.31
+    },
+    {
+      "id": "compressor_loop",
+      "category": "mech",
+      "file": "compressor_loop.mp3",
+      "loop": true,
+      "duration_s": 2.0,
+      "bytes": 24812,
+      "raw_rms_db": -20.0,
+      "raw_peak_db": -6.89
+    },
+    {
+      "id": "transmission_loop",
+      "category": "mech",
+      "file": "transmission_loop.mp3",
+      "loop": true,
+      "duration_s": 2.0,
+      "bytes": 24812,
+      "raw_rms_db": -32.04,
+      "raw_peak_db": -16.48
+    }
+  ]
+}
