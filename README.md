@@ -1,6 +1,6 @@
 # TOTALLED
 
-[Play TOTALLED](https://mopeyjellyfish.github.io/totalled/)
+[Play TOTALLED](https://totalled.davidhall.tech/)
 
 A browser racing and demolition derby game. Pick a car in the garage, choose an event, and start driving. Try practice to get a feel for the car before taking on the pack.
 
